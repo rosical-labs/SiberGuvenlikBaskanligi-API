@@ -46,7 +46,9 @@
 101-de-online-mobile-bugune-ozel-tr.online-shop-tr.com
 101-de-ramazana-ozel-kampanya.sepete-ekle-mobilde-store-tr.cfd
 101-extra-alisveris-indirim-mobil-online-tr.alisveris.me
+101-extra-alisveris-mobil-cep-tr.giris-mobilde.online
 101-extra-alisveris-mobilde-bugune-ozel-sepet.sponsorum.site
+101-extra-bugun-icin-gecerli-alisveris-indirimi-mobil.search-tr.online
 101-extra-bugune-ozel-alisveris-sepet-indirim-cepte-tr.trendvs.online
 101-extra-bugune-ozel-alisveris-tr.bilcep.online
 101-extra-bugune-ozel-indirim-alisveris-sepeti-cepte-shop-tr.indirimde-biz-tr.online
@@ -109,6 +111,7 @@
 101-extra-online-alisveris-sadece-bugun-indirim.cepselci.site
 101-extra-online-bugune-ozel-mobil-indirim-sepeti-tr.trend-burada-tr.online
 101-extra-online-bugune-ozel-sepette-indirim-asliveris-cep-tr.sepetteal.online
+101-extra-online-mobil-alisveris-indirimi-tr.boy040563.site
 101-extra-online-mobil-sadece-bugune-ozel-firsatlar.online-trend.online
 101-extra-online-ozel-alisveris-indirim-tr.alisveris.top
 101-extra-online-ozel-firsatlar-mobil-sepet-tr.bilgi-ver.online
@@ -146,6 +149,7 @@
 101-extra-sadece-bugune-ozel-indirim-sepeti-tr-shop.tr-sepettex.online
 101-extra-sadece-bugune-ozel-mobil-alisveris-indirimleri-shops.shops-trendtr.online
 101-extra-sadece-bugune-ozel-mobil-alisveris.siparisvar.top
+101-extra-sadece-bugune-ozel-mobil-cep-tr.siparis.top
 101-extra-sadece-bugune-ozel-mobil-indirim-sepeti-tr.eticaret-mobil.online
 101-extra-sadece-bugune-ozel-mobil-indirim-sepeti-trend.websepet-tr.online
 101-extra-sadece-bugune-ozel-mobil-indirim-sepeti.sepetteindirim.online
@@ -191,6 +195,9 @@
 101-kampanyalaribuguneozel.sbs
 101-kasimfirsatslar.org
 101-kasimfirsatslr2.org
+101-mobil-alisveris-online-tr.kasim-ozel.online
+101-mobil-alisveris-sadece-bugune-ozel-tr.meraz441.me
+101-mobil-alisvers-online-ozel-tr.sponsorda.online
 101-mobil-bugune-ozel-alisveris-sepeti-indirim-mobilde-tr.sepetimde.online
 101-mobil-bugune-ozel-extra-indiriml.shopping-tr.online
 101-mobil-bugune-ozel-online-alisveris-indirim-sepet-tr.vibe9958.site
@@ -763,6 +770,7 @@
 6tw2n.com
 6w3b5.com
 6xd7k.com
+6xentavexoriontechnologies.cyou
 6z1x5.com
 7.ddns.me
 7171717171.duckdns.org
@@ -929,6 +937,7 @@ a-1o1-giris-menuleri.duckdns.org
 a-1o1-hizmet-ekim-stanley-termoslari.duckdns.org
 a-1o1-market-stanley-aktif-indirimi.opik.net
 a-cpte-tbde.myonlineportal.ch
+a.101can-firstgecekasim.org
 a01.ai-poolion.cc
 a10001firstlari.giize.com
 a101-aktuel.netlify.app
@@ -1685,6 +1694,7 @@ aztecbuilders.xyz
 aztectalents.xyz
 azure-dgdq.dpages.app
 b-hstarn.cfd
+b.101-kasimgece29w.org
 b2k8v.com
 b2n8w.com
 b2ro.com
@@ -2203,6 +2213,7 @@ cahidepalazzo.online
 caipiao.dev
 caixaentradas1inboxshop.site
 cakadisticaret.com
+calarsaat.best
 calarsaat.casa
 calarsaat.click
 callmylove.cyou
@@ -2259,7 +2270,6 @@ caterpillarinturkiye.top
 caterpillarturkeyonline.com
 cathaybk-garantibbva.com.ph
 caude.ai
-caydemligi.online
 cayyemekleri.evyemekleritarifleri.lol
 caza995.site
 cb.golden-digger.art
@@ -2362,6 +2372,7 @@ cevgerepilokigufere.club
 cex9fo17tyc4glmylk.live
 cexaca1409.site
 ceydacicek.com
+cez0624.site
 cezadosyabilgi.com
 cezadosyabilgisi.com
 cezagov.com
@@ -2587,6 +2598,7 @@ curitexa.com
 curlybucket.com
 cursor-ads.com
 cutequeen.com
+cuz0405.site
 cuzdanimguvende.net
 cuzdar774.site
 cvbngdfvc.com
@@ -2916,6 +2928,7 @@ e-sahibinden.ile-sepetten-islem.com
 e-servisler10.sbs
 e-sozlesmem.com
 e-store-tr.online
+e-sube.cepteteb-online.com
 e-sube.hedefborsa.com
 e-tog.com
 e-yatirimci.com
@@ -3197,13 +3210,13 @@ esnewsot.com
 esora.top
 esorgudava.com
 esorguhazine.com
-esorguhazine.org
 esorgulagib.com
 esorgumaliye.com
 esorgutr.org
 espresssotalents.xyz
 esube-qnbfinansbank.ph
 esube-teb-online.my-homeip.de
+esube.cepteteb-online.com
 esube.osmnlportfoy.com
 esubedunya.com
 esubedunyamportfoy.com
@@ -3504,6 +3517,7 @@ feints.cfd
 feiyang.my
 fekolakki.co
 felfelikolen.sbs
+fenvatru.cfd
 fep0bupuhag2-o0kk.workers.dev
 ferhatgelbanaat.duckdns.org
 ferrari-invite.com
@@ -3597,6 +3611,7 @@ fkdocuments.com
 fkjsnsdjfskf.com
 flairvale.com
 flareru.live
+flashbasvurugiris11653343.sbs
 flashbasvurugiris12352343.sbs
 flashbasvurugiris451203.sbs
 flashbasvurular1254356.sbs
@@ -4056,7 +4071,6 @@ gptbot.sytes.net
 grantibbva-turkey.com
 gratis-tr.iynsed.com
 gratis-tr.raspberrydevice.com
-gratis-tr.sendreward.com
 gratis.aarikpokras.com
 gratis.adblickgranos.com
 gratis.cmogaming.com
@@ -4729,7 +4743,6 @@ hizligecisrehberi.web.app
 hizligecisyuklemniz.web.app
 hizligelir.duckdns.org
 hizliislem.net
-hizliislemlerr.art
 hizlikontrolmerkezi.abrdns.com
 hizlionline-bilgi.com
 hizliotoavs.com
@@ -4781,7 +4794,6 @@ hmmnnasertyy.com
 hmnbhcdbsd.art
 hmnbrdafrstkpn.shop
 hmnbsdbsd.art
-hmnbsvranlk.art
 hmnislmkntaos.net
 hmnkmpsnde.shop
 hmnlaktnasmat.blogspot.com
@@ -5214,7 +5226,6 @@ istanbulbasvurutr.lol
 istanbulbelggm.xyz
 istanbulbelgimbasvur.lol
 istanbulbelgimbasvur.xyz
-istanbulbelimkart.xyz
 istanbulhizli.duckdns.org
 istanbulkartbasvuru.lol
 istanbulkartbasvuru.pro
@@ -6722,7 +6733,6 @@ ninettygifve.net
 ninjafrog.pro
 nissxndaki-kampnxylarm.com
 nitroswim.opticaberl.com
-njdafbhfbwehjasjkg.duckdns.org
 njfdfnjsdfjnkdsnfjsfkj.shop
 njkfsdsndfjnsjfkskj.shop
 njkjkgjksdkjgksj.duckdns.org
@@ -7430,6 +7440,7 @@ quantstormix.world
 quantsystemai.academy
 quantumtr.online
 qubervantelligence.cyou
+quia-voluptatibus-magnam.top
 quickfly.online
 quickkey.cc
 quietbotatt.com
@@ -7552,7 +7563,6 @@ repo-centos-webstatic-world.securitytactics.com
 repo-centos-webtatic.serveftp.com
 repo-ubuntu-webstatic-world.securitytactics.com
 repo-webtatic-server.servehttp.com
-rerrasnahfd.blogspot.com
 rescarkurumsalkiralama.com
 reserved-urgent-predictions-pipe.trycloudflare.com
 resight-cheats.net
@@ -8266,7 +8276,6 @@ solar-cloud-branch.pages.dev
 solaraexecutor.online
 solenntia.com
 solixup.com
-soljmarlktlr.calilncenmaknlr.sbs
 solkmalrkeler.sualtihizleri.shop
 solkmce-pte.lol
 sollink.cloud
@@ -8455,7 +8464,6 @@ surveillance.1qq.cam
 suwaccqi.com
 svdksvldksnkz.xyz
 svdlryrklrdenbrdsa.duckdns.org
-svdlyrklerdenbyzzzz.duckdns.org
 svglmymnlymbnsd.shop
 svglmymnlymbnsd.xyz
 svsvsvsv123sv.duckdns.org
@@ -8962,6 +8970,7 @@ trendyol.luxe
 trendyol.mobilservisler-37.sbs
 trendyol.mobilservisler-77.sbs
 trendyol.one
+trendyol.sizin-sepette.com.tr
 trendyoleda.com
 trendyolexpress.cc
 trendyolgiftcards.com
