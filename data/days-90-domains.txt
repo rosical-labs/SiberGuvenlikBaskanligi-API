@@ -1361,7 +1361,6 @@ a101destanleyindirimiaktif.duckdns.org
 a101ekimayistanleyfirsati.gleeze.com
 a101extra.sbs
 a101eylulfirsatlari.duckdns.org
-a101firsaturunu.duckdns.org
 a101harcaharcabitmezseri.duckdns.org
 a101harcaharcabitttmez.xyz
 a101heyecanli.xyz
@@ -8861,7 +8860,6 @@ mhrsrandevuonline.com
 mhrsrandevuonline.lol
 mhrsrandevuonline.vip
 mhrsrandevuonline.xyz
-mhrsrandevuonlinehizmetlerbasvurunoktasi.duckdns.org
 mhrsrandevuornek.duckdns.org
 mhrsrandevutr.com
 mhrsrandevutr.net
