@@ -3395,8 +3395,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -5128,7 +5128,6 @@ flnd-my-iphone.lat
 flrsatkasimlarl.com
 flrsatlarkapinakadargeldi-sendeal.com
 flrsatlarkaplda.com
-flrsatlaronline.com
 flrsatsokhepberaber.lol
 fluxlent.online
 fluxstormhub.com
@@ -6701,7 +6700,6 @@ hofelkmenst.duckdns.org
 hofesmensetjer.duckdns.org
 hofesnesmtkerk.duckdns.org
 hojesjelretekset.duckdns.org
-hojesterser.duckdns.org
 hoka-turkiye.com
 hokayakabiturkiye.com
 holdboost.store
@@ -8932,7 +8930,6 @@ mhsrrekaliya.site
 mhsrrekaliyb.site
 mhsrrekaliyc.site
 mhsrrekaliyd.site
-mhsrrrchas.site
 mhssraca.buzz
 mhssraca.cyou
 mhssraca.fun
