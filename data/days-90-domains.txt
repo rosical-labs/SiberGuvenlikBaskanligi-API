@@ -3395,8 +3395,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -11751,7 +11751,6 @@ soarbox.net
 socasttool.com
 social-contributors-andale-installation.trycloudflare.com
 socluo.cc
-soelmarltlerer.com
 sofewasujyl.company
 sofnrsltarrkmpnyabsvr123821.online
 sofradanmu.465165864.sbs
