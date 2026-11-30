@@ -1750,7 +1750,6 @@ evdeherkesbunuistiyor.sbs
 eventrsvp-217-60-102-48.sslip.io
 eventrsvp.app
 evernixas.com
-evim-basvurular.com
 evlerbasvurularbenim.com
 evlerimbasvurubenim.com
 evolutionapi.click
