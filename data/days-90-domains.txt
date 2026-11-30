@@ -1434,7 +1434,6 @@ accounts-cgi.lvborses.net
 accounts-google-signin.duckdns.org
 accounts-mail-google.com
 accounts.natrlyi.com
-accuaritaion-loy-g.myonlineportal.ch
 acdsafwevsd.giize.com
 acelepay.cfd
 acfpdorg.securemailencryptit.com
@@ -9326,7 +9325,6 @@ newapi.pro
 newblackage.com
 newforsiruisadd.ydns.eu
 newgnrylevbiitimi.giize.com
-newgzmligunlerdyzbiz.duckdns.org
 newhlhla.giize.com
 newly1-iste64.cfd
 newminersage.com
