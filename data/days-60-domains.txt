@@ -9477,7 +9477,6 @@ www-cepl-tvb-dolu.myonlineportal.ch
 www-cept-b-on.myonlineportal.ch
 www-cept-tb-on.myonlineportal.ch
 www-ceptb-ayricalik-on.myonlineportal.ch
-www-cepte-acc-tvb.myonlineportal.ch
 www-cepte-ass-tb.my-homeip.de
 www-cepte-ayricalik-tvb.myonlineportal.ch
 www-cepte-entry-tvb.myonlineportal.ch
