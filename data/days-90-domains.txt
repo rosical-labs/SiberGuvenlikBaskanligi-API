@@ -3390,8 +3390,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-Cezainfaz.org
 cezainfaz.org
+Cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -12433,7 +12433,6 @@ tekbasvuru.abrdns.com
 tekcihazaktivasyonlinki.duckdns.org
 tekcihazlaraktivasyonlinki.duckdns.org
 tekgercektazmanya.duckdns.org
-teklifonunde.abrdns.com
 teklifzamani.abrdns.com
 teknikdepom.com.tr
 teknikhangar.com.tr
