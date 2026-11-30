@@ -5578,11 +5578,6 @@ kmsorgulamahizmetlerii.web.app
 kmsorgulamahizmetlerim.com
 kmsorgulamaiislemleri.web.app
 kmsorgulamaiislemleri1.web.app
-kmsorgulamaislemleri1.web.app
-kmsorgulamaislemleri2.web.app
-kmsorgulamaislemleri3.web.app
-kmsorgulamaislemlerican.web.app
-kmsorgulamaislemleritr.web.app
 kmsorgulamammaiaiz.web.app
 kmsorgulamammizz34.web.app
 kmsorgulamaonlinee.web.app
@@ -9514,7 +9509,6 @@ www-cepteteb-ayricalik.my-homeip.de
 www-cepteteb-li-com.myonlineportal.ch
 www-cepteteb.my-homeip.de
 www-ceptetebmobil-com-tr.my-homeip.de
-www-ceptetepde-emekli.my-homeip.de
 www-ceptetepden-emekliye.my-homeip.de
 www-codtbde-extend-list.myonlineportal.ch
 www-comment-tb-ayrica.myonlineportal.ch
