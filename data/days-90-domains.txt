@@ -3390,8 +3390,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -8543,7 +8543,6 @@ marketai.tr
 marketaktifa101firsatlarim.duckdns.org
 marketbloom.vip
 marketcraftx.gifts
-marketimcebimde.com.ph
 marketindirimkacmaz.duckdns.org
 marketinga101de.duckdns.org
 marketlumena.com
