@@ -4308,8 +4308,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamahkeme.com
 cezamahkeme.org
 cezamahkemelerin.org
@@ -13749,7 +13749,6 @@ package-proxy.cf6oobworker.workers.dev
 package-proxy.cf7oobworker.workers.dev
 package-proxy.cf8oobworker.workers.dev
 paeknotes.giize.com
-pafada-dertuyyu.lol
 paibu.cn
 painel.installscenter.com
 painelwebradiodigital.awardspace.info
@@ -19849,7 +19848,6 @@ zoom4usinvite.space
 zoomcares.zoom.us.ikd3.mjid.web.id
 zoominvite-us09web-user08b.pages.dev
 zoraptly.com
-zortlata.ezpizi.click
 zotasawe.com
 zovik.lol
 zqnjxkvlmprtdwhc.sbs
