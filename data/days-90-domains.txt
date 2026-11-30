@@ -3395,8 +3395,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -13256,7 +13256,6 @@ vatandas-uyap.eu
 vatandas-uyap.sbs
 vatandas-uyapgov.sbs
 vatandasgiris.org
-vatankonutlari-toki.vercel.app
 vaysizinbenasdsda.duckdns.org
 vazoist34.linkpc.net
 vazz3321.site
