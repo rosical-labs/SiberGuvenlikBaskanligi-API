@@ -4687,7 +4687,6 @@ eylul-burada.org.tr
 eylul-izeltassepet.dnsup.net
 eylulaylburda.com
 eylulcskmpnya.duckdns.org
-eylulcspkmpny.duckdns.org
 eylulfirsatlarim.com
 eylulfirstlari.duckdns.org
 eylulflrsatlarl.com
@@ -6604,7 +6603,6 @@ hizmetlerim.click
 hizmetlerisadlad.click
 hizmetnoktasindeyizonlne.online
 hizmetsektorundyzbiz.sbs
-hizmetservisleriburada.sbs
 hjazfioe.surf
 hk.kalyanavaram.com
 hklgst.web.app
@@ -7661,7 +7659,6 @@ katkat-koop.duckdns.org
 katkatlahemen.duckdns.org
 katlakatlakoop.duckdns.org
 katlg1001helbi.duckdns.org
-kayalaronlinehizmtler.duckdns.org
 kayit-akbank.ph
 kayit-formu.com
 kayit-oi.live
@@ -11579,7 +11576,6 @@ siparislerimonline.com
 siparisonayla.online
 siparisteslimati.com
 siparscomtryuadepo6481.duckdns.org
-sipsapsop.click
 sirius.surpasstools.com
 sirkipdol.net
 siruvise.ydns.eu
@@ -12497,7 +12493,6 @@ tidebreak.xyz
 tiegsela.sbs
 tiktok.dev
 tilkibozum.com
-timberwavecommerce.cfd
 timesync.to
 timesyncserver-312453.com
 timesysnc.net
