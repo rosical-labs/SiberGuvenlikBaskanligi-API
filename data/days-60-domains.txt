@@ -5484,7 +5484,6 @@ kilometresorgubayinz.web.app
 kilometresorgucu.web.app
 kilometresorgucubayinz.web.app
 kilometresorgudetay.web.app
-kilometresorguhesaap.web.app
 kilometresorgumrkezi.web.app
 kimbunasasirmazkisizinicin.sbs
 kincikdekelmek.world
