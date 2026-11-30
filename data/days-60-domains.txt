@@ -5587,7 +5587,6 @@ kmsorgulamahizmetlerii.web.app
 kmsorgulamahizmetlerim.com
 kmsorgulamaiislemleri.web.app
 kmsorgulamaiislemleri1.web.app
-kmsorgulamaislemleri.web.app
 kmsorgulamaislemleri1.web.app
 kmsorgulamaislemleri2.web.app
 kmsorgulamaislemleri3.web.app
@@ -7051,9 +7050,6 @@ pazarama.islemkanali.com
 pazarama.kargohizi.com
 pazarama.kargoilesiparis.com
 pazarama.kargomhizlikapimda.com
-pazarama.odeme-onay-1283.com
-pazarama.odeme-onay-1284.com
-pazarama.odeme-onay-1285.com
 pazarama.odeme-onay-1286.com
 pazarama.odeme-onay-1287.com
 pazarama.odeme-onay-1288.com
@@ -9666,7 +9662,6 @@ xafirbix.com
 xalamor.com
 xbsti.com
 xc84w84dx6f4.duckdns.org
-xcdr12wq1w.com
 xd.unfair.cc.cd
 xdxdxdxdd.duckdns.org
 xfuaxlw4-afs.icu
