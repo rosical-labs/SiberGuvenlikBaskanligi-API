@@ -4292,8 +4292,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-Cezainfaz.org
 cezainfaz.org
+Cezainfaz.org
 cezamahkeme.com
 cezamahkeme.org
 cezamahkemelerin.org
@@ -7473,7 +7473,6 @@ grandtemizelotel.com
 granti-web.nicepage.io
 granti-webbn.nicepage.io
 grantibbva-turkey.com
-grantiibba.duckdns.org
 grantiscylk.cfd
 gratigir.s.gy
 gratis-mr.ddnsgeek.com
