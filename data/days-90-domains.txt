@@ -3400,8 +3400,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-Cezainfaz.org
 cezainfaz.org
+Cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -4409,7 +4409,6 @@ eldeneleyardimlasma.org
 eldengelenler.click
 eldoria.blog
 elektronik-dolap.com
-elektronik-urunler-sepetimiz.com
 eleleverdikcesizlerle.cfd
 elementsplugin.duckdns.org
 elevenlebs.io
@@ -11227,7 +11226,6 @@ sahibinden-siparis.guvendesepetim.online
 sahibinden-tr-paramguvende.siparis-onayi.shop
 sahibinden.alisveris-islemsepet-15.sbs
 sahibinden.bireyselsiparisin.online
-sahibinden.elektronik-urunler-sepetimiz.com
 sahibinden.get-guvenliodeme.online
 sahibinden.guvenliodeme-get.online
 sahibinden.id10482.cfd
