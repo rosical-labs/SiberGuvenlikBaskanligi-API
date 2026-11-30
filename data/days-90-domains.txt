@@ -2385,7 +2385,6 @@ aws-us-east-3.com
 awstore.cloud
 awwx.lol
 awxu1nls82f9daf0id51.com
-axafilo.com
 axelarbuilders.ink
 axelartalents.xyz
 axmonest.duckdns.org
@@ -3400,8 +3399,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-Cezainfaz.org
 cezainfaz.org
+Cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -9956,7 +9955,6 @@ otelomysuj.online
 otoavistr.net
 otoavs.com
 otoavsfilo.com
-otocikma-ilan.replit.app
 otojetplus.com
 otokocarackirala.net
 otokocavs.org
