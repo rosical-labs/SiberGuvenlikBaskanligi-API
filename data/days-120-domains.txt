@@ -4292,8 +4292,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamahkeme.com
 cezamahkeme.org
 cezamahkemelerin.org
@@ -19259,7 +19259,6 @@ xwlink.cloud
 xx00212s021.duckdns.org
 xx005.shop
 xx009.shop
-xxxswwwsxsxwxsxwxxxx.duckdns.org
 xxxxxxxxx.sbs
 xxxxxxxxx111111.click
 xxxxxxxxx111111.sbs
