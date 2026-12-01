@@ -6155,7 +6155,6 @@ mgsend.org
 mh-hstnrnd.cfd
 mh-rdvzmni.cfd
 mhbksdfs.art
-mhburdagln.shop
 mhdsgfsdgh.art
 mhdshgsdfv.art
 mheresrandevu.cfd
@@ -9426,13 +9425,11 @@ www-cept-b-on.myonlineportal.ch
 www-cept-tb-on.myonlineportal.ch
 www-ceptb-ayricalik-on.myonlineportal.ch
 www-cepte-ayricalik-tvb.myonlineportal.ch
-www-cepte-entry-tvb.myonlineportal.ch
 www-cepte-iste-tvb.myonlineportal.ch
 www-cepte-katil-tb.myonlineportal.ch
 www-cepte-mikro-tb.myonlineportal.ch
 www-cepte-mobile.my-homeip.de
 www-cepte-off-tvby.myonlineportal.ch
-www-cepte-tool-tb.myonlineportal.ch
 www-ceptede-tb-ayricalik.myonlineportal.ch
 www-ceptentry-tb-extend.myonlineportal.ch
 www-cepteteb-ayricalik.my-homeip.de
