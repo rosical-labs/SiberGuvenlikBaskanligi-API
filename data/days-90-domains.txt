@@ -10067,7 +10067,6 @@ pazarama.ikinciel-alisverisler.com
 pazarama.ikinciel-ilan.com
 pazarama.ikinciel-sat.com
 pazarama.ikinciel-sepet.com
-pazarama.ilan-ikinciel.com
 pazarama.ile-islemlerdeyim.com.tr
 pazarama.ile-sepet.com.tr
 pazarama.ile-siparisiniz.com.tr
