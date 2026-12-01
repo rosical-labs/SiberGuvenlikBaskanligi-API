@@ -4260,8 +4260,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-Cezainfaz.org
 cezainfaz.org
+Cezainfaz.org
 cezamahkeme.com
 cezamahkeme.org
 cezamahkemelerin.org
@@ -19261,7 +19261,6 @@ yenibasvurumerkezi.cfd
 yenibbvuislemenu.linkpc.net
 yenicanreklam.sbs
 yenidegermerkezi.com
-yenidenbakis.abrdns.com
 yenidengor.abrdns.com
 yenidenteklif.abrdns.com
 yenidom1.shop
