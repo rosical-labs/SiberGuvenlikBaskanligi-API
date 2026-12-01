@@ -15423,7 +15423,6 @@ sahibindenparamguvende.store
 sahibindenparamguvende.tr-siparisget.online
 sahibindenparamguvendeget.wordpress.com
 sahibindenparamguvendegetilan.wordpress.com
-sahibindenpay.shop
 sahibindenpay.store
 sahibindensatici.live
 sahibindensatis.live
