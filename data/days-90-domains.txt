@@ -913,7 +913,6 @@
 51515151222.duckdns.org
 516867200712.cloud
 5169426237609.cloud
-52165215.sbs
 524125213.sbs
 52727281727.duckdns.org
 52ndk.com
@@ -3368,8 +3367,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-Cezainfaz.org
 cezainfaz.org
+Cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -8213,7 +8212,6 @@ llllllllllllllllllllllllllllllllllllllllllllllllll.info
 llllllllllllllllllllllllllllllllllllllllllllllllll.site
 lloydsbankgarantibbva.com.ph
 lls6vre6e6desls3ee28shs9ehhhh.tcp64.de
-lmktan.net
 lnaktnaksnta.net
 lndirim-cepte-flrsatlar-sizinle.duckdns.org
 lndirimayieylultt.com
