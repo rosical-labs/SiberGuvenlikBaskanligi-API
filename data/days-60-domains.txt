@@ -266,7 +266,6 @@
 11x2335451.duckdns.org
 1201828182181.webredirect.org
 1204010259.click
-1222222222994949388.webredirect.org
 1222233122455666512255990.xyz
 1222233122455666512255994.xyz
 1222233122455666512255995.xyz
@@ -2262,7 +2261,6 @@ cepteteb-mobilim.my-homeip.de
 cepteteb-pro.my-homeip.de
 cepteteb-sube.my-homeip.de
 cepteteb-tr.my-homeip.de
-ceptetebdeniz.my-homeip.de
 ceptetebli-mobil.my-homeip.de
 ceptetebte-tr.my-homeip.de
 cepteteteb-cepteteb.duckdns.org
@@ -7348,7 +7346,6 @@ rehinlesim.live
 rehinlesim.site
 reklamgorilcan.sbs
 reklamimgeldi.sbs
-reklamkristel.sbs
 rekokekosserrt.sbs
 relklam.cfd
 remark.tanktvvip.com
