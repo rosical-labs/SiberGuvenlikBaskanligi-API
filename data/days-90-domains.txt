@@ -5295,7 +5295,6 @@ garantibankasiucretsizbasvuruyap.vercel.app
 garantibankasiucretsizkartkredibasvuruyap.vercel.app
 garantibankbbv.vercel.app
 garantibasvuru.cloud
-garantibbva-admin.com.ph
 garantibbva-aidat.vercel.app
 garantibbva-aidat.web.app
 garantibbva-api.ph
