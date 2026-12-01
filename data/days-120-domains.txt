@@ -2231,7 +2231,6 @@ animalview.xyz
 animocabuilders.xyz
 animocacouncil.xyz
 aninda-basvurularim-com-garanti.duckdns.org
-aninda-kredi-basvuru.cloud
 anindabasvur.cfd
 anindaonayli.com
 anindateklifler.abrdns.com
@@ -4291,8 +4290,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-Cezainfaz.org
 cezainfaz.org
+Cezainfaz.org
 cezamahkeme.com
 cezamahkeme.org
 cezamahkemelerin.org
