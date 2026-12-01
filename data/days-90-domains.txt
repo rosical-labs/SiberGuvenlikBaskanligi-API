@@ -486,7 +486,6 @@
 124992004888522.webredirect.org
 124992004888532.webredirect.org
 125122151251.duckdns.org
-125125121.click
 125125121.xyz
 125125125.duckdns.org
 1254598989899898.duckdns.org
@@ -3372,8 +3371,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -5979,7 +5978,6 @@ halkbnk.com.tr
 halkburadapromosyon.xyz
 halkdijital.shop
 halkefeso.bot.cd
-halkfirsat.cam
 halkfirsat.tech
 halkkoaperatifmarket.firstclasstaste.app
 halklimit.help
@@ -11356,7 +11354,6 @@ sendreward.com
 senekolimal.online
 senekolimal.sbs
 senideburayacektik.xyz
-sensemeks.duckdns.org
 sensemeksa.duckdns.org
 sensizolmazsensizolmaz.com
 sepet-bilgilendirmesi.online
