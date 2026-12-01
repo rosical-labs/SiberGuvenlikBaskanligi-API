@@ -4257,8 +4257,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamahkeme.com
 cezamahkeme.org
 cezamahkemelerin.org
@@ -16447,7 +16447,6 @@ sosyaldestek.net
 sosyalhizmetbasvuru.site
 sosyalislemitalep.online
 sosyalkirabasvur.sbs
-sosyalkonut-toplukonut.vercel.app
 sosyalkonut-toplukonutlar.vercel.app
 sosyalkonut-turkiye.vercel.app
 sosyalyardim.duckdns.org
