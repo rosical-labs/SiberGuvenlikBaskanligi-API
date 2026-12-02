@@ -3355,8 +3355,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -3878,7 +3878,6 @@ dijitalurun-aynigunkapinda.duckdns.org
 dijitalweb-ziraatbireysel.sbs
 dildochecker.site
 dinamikmenkuldeger.net
-dinamiksube.com
 diplomaalma.web.app
 diplomatic-mfa.org
 diplomaticwallet.com
@@ -7174,7 +7173,6 @@ istanbulbelgimrandevutrkart.xyz
 istanbulbelimkart.xyz
 istanbulbellggiimm.xyz
 istanbulbelllggimm.com
-istanbulbelrlgim.xyz
 istanbulhizli.duckdns.org
 istanbulhovardasi.sbs
 istanbulkartbasvuru.lol
