@@ -1374,7 +1374,6 @@ a101perekende.duckdns.org
 a101pro.shop
 a101reklam.com
 a101stanleyfirsatlaraktifekimayinda.duckdns.org
-a1capitalmenkulonline.com
 a1kapitalmenkulonline.com
 a1nsmdnsdkn.click
 a1o1alsvrs.duckdns.org
@@ -3353,8 +3352,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
