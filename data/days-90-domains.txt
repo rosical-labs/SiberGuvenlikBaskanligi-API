@@ -7464,7 +7464,6 @@ karacabuy.homes
 karacacarsafs.homes
 karacadefa.homes
 karacadesign.shop
-karacadiscount.homes
 karacadovs.shop
 karacafirsat.shop
 karacahappy.shop
