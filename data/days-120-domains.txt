@@ -4138,7 +4138,6 @@ cepte-lndirim-flrsatlari.duckdns.org
 cepte-lndirim-gunleri.com
 cepte-lndirimlerin.com
 cepte-shop-tr.online
-cepte-shop.online
 cepte-t-e-b-com-tr.my-homeip.de
 cepte-teb-com-tr.my-homeip.de
 cepte-teb-com.my-homeip.de
@@ -13715,7 +13714,6 @@ paribuaraba-yakala.link
 paribucark-alhediye.com
 paribucark-alhediye.info
 paribucark-burada.info
-paribucark-burada.link
 paribucark-geldi.com
 paribucark-geldi.info
 paribucark-hediye.com
@@ -13748,7 +13746,6 @@ paribupepe-hediyem.info
 paribupepe-hediyen.info
 paribupepe-hediyesi.com
 paribupepe-hediyesi.info
-paribupepe-hediyesi.link
 paribupepehediyem.com
 paribupepehediyem.info
 paribupepehediyem.link
