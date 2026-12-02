@@ -613,7 +613,6 @@
 182-webs.biz
 182-webs.cfd
 182-webs.help
-182-webs.sbs
 182-webs.store
 182182128.com
 18218219219219.bounceme.net
@@ -2132,7 +2131,6 @@ altinova.live
 altinovainsaat.net
 altinyildizclassics.live
 altinyunushotelcesme.com
-alts6343.blogspot.com
 alumni.evsahibibasvuru.com
 alverionix.online
 alveris.gifts
@@ -4234,8 +4232,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-Cezainfaz.org
 cezainfaz.org
+Cezainfaz.org
 cezamahkeme.com
 cezamahkeme.org
 cezamahkemelerin.org
@@ -8532,7 +8530,6 @@ hizli-gecisetkitkyatirm.web.app
 hizli-gecsektityklemek.web.app
 hizli-havale.com
 hizli-ilan-fast.com
-hizli-islem-merkezi.com
 hizli-islemler-merkezi.com
 hizli-islemtuv.site
 hizli-kilometre-onlinesorgula.web.app
@@ -9880,7 +9877,6 @@ kampanya1o1de.onnumaramalabii.online
 kampanyaarzumindirsim.com
 kampanyabul.sbs
 kampanyafirstlair.sbs
-kampanyagnu.dnsup.net
 kampanyahemen-burada.online
 kampanyahemenburada.online
 kampanyalar.teb.com.se
@@ -13714,7 +13710,6 @@ paribucark-hediye.link
 paribucark-hediyesi.com
 paribucark-kazanci.com
 paribucark-kazanci.info
-paribucark-oyna.com
 paribucark-oyna.info
 paribucark-oyna.link
 paribucark-surada.com
