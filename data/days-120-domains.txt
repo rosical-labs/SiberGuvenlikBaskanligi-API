@@ -4232,8 +4232,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-Cezainfaz.org
 cezainfaz.org
+Cezainfaz.org
 cezamahkeme.com
 cezamahkeme.org
 cezamahkemelerin.org
@@ -16581,7 +16581,6 @@ sube-garenti.my-homeip.de
 sube-hakbank.ph
 sube-kuveyt-mobilturk.duckdns.org
 sube-kuveyt-ttr.duckdns.org
-sube-kuveyt-turk.duckdns.org
 sube-mobilkvyt.duckdns.org
 sube-teb-com-tr.my-homeip.de
 sube.anadolumenkulyatirim.com
@@ -17509,7 +17508,6 @@ trendyol-bridge.duckdns.org
 trendyol-ekargo-4000.netlify.app
 trendyol-khaki-one.vercel.app
 trendyol-poc.ommateum.ninja
-trendyol-siparistamamla.com.tr
 trendyol-siparistamamla.online
 trendyol.e-hizmetler-35.sbs
 trendyol.guvenli-hizmet.online
@@ -19329,7 +19327,6 @@ z1raatb4nkasi.duckdns.org
 z2k7m.com
 z2t4q8.com
 z34777.site
-z3ratvv.cfd
 z3z07444.site
 z4m8p2x7k1n9v5q3r6t0.sbs
 z4t8n2v6q1.lol
