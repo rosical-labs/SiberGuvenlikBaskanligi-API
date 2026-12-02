@@ -4249,8 +4249,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamahkeme.com
 cezamahkeme.org
 cezamahkemelerin.org
@@ -17269,7 +17269,6 @@ tiogleon.com.tr
 tiogleon.org
 tipsma.xyz
 tirreklerebalon.duckdns.org
-tirtiillkelebekvadisi.duckdns.org
 tispirtesse.com
 titanixo.com
 titlevoy.com
