@@ -4232,8 +4232,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-Cezainfaz.org
 cezainfaz.org
+Cezainfaz.org
 cezamahkeme.com
 cezamahkeme.org
 cezamahkemelerin.org
@@ -17513,7 +17513,6 @@ trendyol-bridge.duckdns.org
 trendyol-ekargo-4000.netlify.app
 trendyol-khaki-one.vercel.app
 trendyol-poc.ommateum.ninja
-trendyol-siparistamamla.com
 trendyol-siparistamamla.com.tr
 trendyol-siparistamamla.online
 trendyol.e-hizmetler-35.sbs
