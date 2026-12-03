@@ -412,11 +412,13 @@
 110100firsat.duckdns.org
 1102000443225.duckdns.org
 110firsatlari.duckdns.org
+11111000000111111.gotdns.ch
 1111111110.sbs
 1111111110000000.sbs
 11111111111100993.webredirect.org
 111111111111111332.webredirect.org
 111111111111uu11.xyz
+111111125.sbs
 1111112541112.bounceme.net
 11111128200049.bounceme.net
 1111112820004933.bounceme.net
@@ -429,6 +431,7 @@
 1111x1111.sbs
 111hizligiris.duckdns.org
 111rl.link
+11210101010101101.duckdns.org
 11222656232336459895225890.duckdns.org
 11222656232336459895225891.duckdns.org
 1124111123.com
@@ -445,6 +448,7 @@
 120219292929388.webredirect.org
 120298573000294.webredirect.org
 1204010259.click
+12128218821821821821.webredirect.org
 12182188182343.webredirect.org
 1220294899922.bounceme.net
 122048882008288.bounceme.net
@@ -554,9 +558,9 @@
 13395003853566003.duckdns.org
 13395003853fark.duckdns.org
 13d.pw
+14151251.xyz
 142221111221154455589893.xyz
 146971.xyz
-14745155571455.webredirect.org
 1477852kmnpnyaaprmsynnbasvrrr.click
 1477852kmnpnyaaprmsynnbasvrrr.online
 14785236kmpnyabsvrprsmyn.info
@@ -799,7 +803,6 @@
 315455564447889889989993.duckdns.org
 315ygdsagad.duckdns.org
 317sndaaereckkmpnya.pro
-3212221112445479895.duckdns.org
 3212221112445479897.duckdns.org
 3212221112445479898.duckdns.org
 3212221112445479899.duckdns.org
@@ -1030,6 +1033,7 @@
 5k6w7v.com
 5k7m1.com
 5kassmm.blogspot.com
+5klyvox.cyou
 5ljvjo.info
 5m6d1.com
 5ma4v.com
@@ -1140,6 +1144,10 @@
 7312211422245222224552245591.xyz
 7312211422245222224552245593.xyz
 7312211422245222224552245594.xyz
+7312211422245222224552245595.xyz
+7312211422245222224552245596.xyz
+7312211422245222224552245597.xyz
+7312211422245222224552245598.xyz
 737166.sbs
 7456565892854851453.duckdns.org
 74589snfrprmsyn.info
@@ -1418,6 +1426,7 @@ a-101-mobil-sadece-online-ozel-sepette-indirim-var-tr.magaza.online
 a-101-mobile-ozel-indirimler-online-tr-de.mobil-ozel-tr.online
 a-101-online-sadece-bugune-ozel.mobil-stores-tr.com
 a-101-online-sepette-bugune-ozel-indirim-tr.siparis-online-ozel-tr.site
+a-101-perakendemarket.duckdns.org
 a-101-sadece-bugune-ozel-extra-sepette-indirim-mobil.avantaj-tr.online
 a-101-sadece-bugune-ozel-extra-tr.bireysel-shop-tr.click
 a-101-sadece-bugune-ozel-indi.mobil-ozel.site
@@ -1498,7 +1507,6 @@ a101kapindakasim.com
 a101karacumaindirimleri.sbs
 a101kasimda.com
 a101lerdenalisveris.online
-a101market.duckdns.org
 a101market.netlify.app
 a101marketaliverisaktif.duckdns.org
 a101marketing.duckdns.org
@@ -1566,6 +1574,7 @@ accounts-google-signin.duckdns.org
 accounts-mail-google.com
 accounts.natrlyi.com
 acdsafwevsd.giize.com
+aceaonporsa.gleeze.com
 acelepay.cfd
 acfpdorg.securemailencryptit.com
 acik-deniz-online.my-homeip.de
@@ -1652,6 +1661,7 @@ aertyudmmd.com
 aesqehyu4lzshl.ipv64.net
 aewaterdelivery.com
 af.sdfg54dsf8gdfg.com
+afakfawlaafw.online
 afakfwlaafw.online
 affordableonline.online
 afpakfanwoentaxsa.giize.com
@@ -1746,7 +1756,10 @@ akbankinvestprogram-click.pages.dev
 akbankkampanya.vercel.app
 akbankplayablevercel.vercel.app
 akbankumre.org
+akdenizli.online
+akdenora.online
 akeepleiadfavus.top
+akfilorentacar.com
 akillicepmarket.com
 akillisaatt.duckdns.org
 akillisecimler.org
@@ -1756,7 +1769,6 @@ akkakov.shop
 akkv-l-asr.myonlineportal.ch
 aklimdakikapimda.xyz
 akmpxnya-101eylul.site
-akonlinereklamlar.sbs
 akpinar.gifts
 akportfoy-bi.pages.dev
 akra-frontdeskt.com
@@ -1786,7 +1798,6 @@ aktuelsite.click
 akyatirim-tr.cfd
 akyatirim.info
 akyquiz.site
-al-g.myonlineportal.ch
 al01harcaharcabirmez.duckdns.org
 al0lharcaharcabirmez.duckdns.org
 aladlladin-lambasi.click
@@ -1862,18 +1873,13 @@ alisveris-sepetinde-10.sbs
 alisveris-sepetinde-15.sbs
 alisveris-sepetinde-20.sbs
 alisveris-sepetinde-25.sbs
+alisveriscebinde.store
 alisverisepet-islem-10.sbs
 alisverisepetin-12.sbs
 alisverisepetin-13.sbs
 alisverisepetislem-15.sbs
 alisverisfirsati.com
 alisverisfirsatlari.com
-alisverishizmetin-20.sbs
-alisverishizmetin-25.sbs
-alisverishizmetin-30.sbs
-alisverishizmetin-35.sbs
-alisverishizmetin-40.sbs
-alisverishizmetin-50.sbs
 alisverisimeyonlendirarzum.online
 alisverisinsepet-17.sbs
 alisverisinsepet-18.sbs
@@ -1908,6 +1914,7 @@ alo182-nerdesin.sbs
 alo182burdahemen.sbs
 alo182online.sbs
 alo182randevu.xyz
+alobarmak.sbs
 alohapages.pp.ua
 alolharcaharcasbitmez.duckdns.org
 alomenstkerest.duckdns.org
@@ -2202,8 +2209,10 @@ aradigindanbilefazlasi.xyz
 aradiginherseyibirarada.sbs
 aradiklarinesyalarburada.sbs
 arafandana.34578567565856.sbs
+arafandana.4234324322.sbs
 arafandana.4531354345.sbs
 arafandana.5765436434456.sbs
+arafandana.64560546456045.sbs
 arafandana.678345367986.sbs
 arafandana.89458645615.sbs
 aralikayiifrisatlariii.kmnpyfrstlarrbsvr139154.online
@@ -2291,6 +2300,7 @@ asaderepilo-cerefere.lol
 asadsd3ad.com
 asan.zapto.org
 asans.my-homeip.de
+asaruvofafys.world
 asasfasfasfjafkajfk.duckdns.org
 asc-yukleme.22web.org
 asc40yukleme.22web.org
@@ -2323,6 +2333,7 @@ asdghbvdasha.art
 asdghvdasha.art
 asdgzxvbzc.art
 asdhashdhashd88238sadh.click
+asdhmasdh.art
 asdjnfewjnjfeqasd.duckdns.org
 asdkfe3daf.duckdns.org
 asdkjfrnwjfe.duckdns.org
@@ -2376,6 +2387,7 @@ asnjfjnwddq.duckdns.org
 aspd-l-arc.myonlineportal.ch
 aspentrekgoods.org
 asri-as-alt-a.myonlineportal.ch
+asrinprojesi.com
 assetqcnetflixstudios.com
 assis-programupdate.top
 assist-logs.oss-accelerate.aliyuncs.com
@@ -2402,6 +2414,7 @@ atat.ink
 ataturkai.info
 atayatirimtr.com
 atb-acb-and.myonlineportal.ch
+ateskarakus.com
 atiiyoruz.space
 atks.group
 atm-acv.myonlineportal.ch
@@ -2456,6 +2469,7 @@ aviskurumsal.org
 avismuhasebe.com
 avisotokocturkey.com
 Avisotokocturkiye.com
+avisotomotivfilo.com
 avisrentacarturkiye.com
 avisresmionlinesozlesme.ltd
 avisrezervasyonbirimi.com
@@ -2484,9 +2498,10 @@ avsaracinkurumsal.com
 avsarackirala.com
 avsarackirala.net
 avsarackirala.online
+avsarackiralamafilo.com
 avsbaerd.giize.com
 Avsbayisi.com
-avscehwvsvanasb.org
+avscarfilogom.com
 avscomtr.com
 avsfiiloarackirala.com
 avsfiiloarackiralama.com
@@ -2510,6 +2525,7 @@ avsfilomkirala.com
 avsfilomkiralama.com
 avsfilomkurumsal.net
 avsfilomkurumsal.org
+avsfilonkirala.com
 avsfilonrentcara.com
 avsfilonukirala.com
 avsfilorent.com
@@ -2519,6 +2535,7 @@ avsfilorentkirala.com
 avsfilorentkiralama.com
 avsfilorezervasyon.net
 avsfiloturkey.net
+avsgroupfilo.com
 avsgrouprentcar.com
 avsguncel.com
 avsguncelkirala.com
@@ -2548,6 +2565,7 @@ avsotorentacar.online
 avsrentacarfilo.com
 avsrentacarfilo.net
 avsrentacars.online
+avsrentfilocar.com
 avsrentkurumsal.com
 avssfilokiralama.com
 avsskiirala.com
@@ -2655,6 +2673,7 @@ barclaysmenkul.com.tr
 barouzlasma.com
 basakcicekcilik.com.tr
 basbrrkmpyprmsyn1454.online
+basbugrentacar.com
 baskenslfmds.click
 bassslyyyrz.duckdns.org
 bassvrnzbzldv.cfd
@@ -2730,7 +2749,6 @@ basvvrkmpyaprmsyn645.pro
 basvvurrkmnpyaprmsyn3189.info
 basvvurrkmnpyaprmsyn3189.pro
 batangemininmallaribunlar.sbs
-batrakossvkad.click
 baybaybebek.duckdns.org
 bayi-bakiyeler.lol
 baykar-basvuru-merkezi.netlify.app
@@ -2802,6 +2820,7 @@ bedotiq.net
 bedroomdesire.xyz
 beebbebe.duckdns.org
 begdirect.org
+begendiginisepetineat.website
 beginislem.22web.org
 beiye935.ie.eu.org
 bekleyenvarislar.com
@@ -2817,7 +2836,6 @@ bellacarkiralama.com
 bellebox.gifts
 bellislem.22web.org
 belsilsorgupaneli1.click
-belsis.buzz
 belsis.live
 belsis.lol
 belsis.sbs
@@ -2871,6 +2889,7 @@ bgntld.site
 bgnvmvghn45443.shop
 bhchealth.inetcities.net
 bhfbvbfg.click
+bhmhmhsrmh.cfd
 bi6x89.info
 bianmindao.com
 bidahagelmeyecekindrm.sbs
@@ -2880,6 +2899,7 @@ bildirimcepte.com
 bileto.com.tr
 biletsitenizallma.site
 bilge-shop.online
+bilgenta.online
 bilgi-cepte.online
 bilgi-ilan-tr.online
 bilgi-ilan.online
@@ -2910,6 +2930,7 @@ bilgisorgu.org
 bilgivermeservisi.bid
 bilipta.top
 bim-aktuel.bounceme.net
+bim-bim-bim.duckdns.org
 bimbimbimbim.com
 bimmrkt.click
 bimtr.shop
@@ -2980,6 +3001,7 @@ bizdenolsun.abrdns.com
 bizdenolur.abrdns.com
 bizdensinizkanks.blogspot.com
 bizdensize.abrdns.com
+bizdetrend.com
 bizherzamanaktifizkral.com
 bizibosver.com
 bizibosver.net
@@ -3125,7 +3147,6 @@ bozdurma.tr
 bozum.co
 bozum.site
 bozumhizmetleri.com
-bp-garantibbva-anna.ph
 bpdaersa.click
 bpost.be-pakje-ontvangen-nl-recevoir-colis-fr.my.id
 bpost.center
@@ -3191,6 +3212,7 @@ bugunbildirim.cfd
 bugunbizyarin.lol
 bugundenhaberlerim.news
 bugundenhazirl.duckdns.org
+bugune-ozel-alisveris-mobil-online-cepte-tr.cepteshop-tr.store
 bugune-ozel-mobil-alisveris-tr.mobilim.store
 bugune-ozel-mobil-sepet-tr.sepetimmobil.store
 bugunsizeozel.cfd
@@ -3240,7 +3262,6 @@ bumuhuguferede-desedede.lol
 bunadegildeneyeverilecek.lol
 bundansonrasahalar.duckdns.org
 bunelosa-tegaviru.lol
-bunualmadanolmaz.sbs
 bunuarayanburada.sbs
 bunuduyandayanamaz.xyz
 bunuencoksenisters.sbs
@@ -3249,6 +3270,7 @@ bunuhemeniste.sbs
 bunuherkeskonusacak.xyz
 bunuoylecegecme.sbs
 bunusendegormelisin.sbs
+bupegu.space
 bupre7ohgaiuqt0.icu
 bur031.site
 burada-nisan.biz.tr
@@ -3275,7 +3297,6 @@ buzzlancing.com
 bva-customer.sbs
 bva-online.click
 bva-promotion.sbs
-bva-request.shop
 bva-tanitim.sbs
 bva-web.shop
 bvc3456.site
@@ -3303,6 +3324,7 @@ c0c8e9350576.securemailencryptit.net
 c0cc.cc
 c0m21q.info
 c1.8r03l.com
+c1a2.top
 c2.installscenter.com
 c2.ios.catcoinglobal.top
 c2.rplix.cc
@@ -3335,6 +3357,7 @@ caldrivet.com
 calik-yedas-yesilirmak-elektrik-dagitim-a-s.pages.dev
 callmylove.cyou
 caltmkatokl.top
+caltsatap.top
 campaignboost.lol
 campreklamim.sbs
 campscapellc.com
@@ -3394,7 +3417,6 @@ catalog-update-microsoft.serveftp.com
 catalog-update-microsoft.servehttp.com
 catalog-update-unix-systems.servehttp.com
 catalog-update-update-microsoft.serveftp.com
-catalystboostfunding.com
 catalystflood.com
 catatoster.com
 catchingthewindoutdoors.org
@@ -3459,7 +3481,6 @@ cebtetebde-ayricaliklar.my-homeip.de
 cedarfenatlas.info
 ceeompatible.info
 cehte-som.lol
-cekememezlikvar.sbs
 cekilis--sans.online
 cekilis-reklam.online
 cekilis-sponsorlu.online
@@ -3529,8 +3550,6 @@ cepte-teb-mobil-giris.interinterlink.com
 cepte-teb-mobile.my-homeip.de
 cepte-teb-mobilim.my-homeip.de
 cepte-teb-pro.my-homeip.de
-cepte-tep-den.my-homeip.de
-cepte-tepli-firsat.my-homeip.de
 cepte.teb.com.se
 cepteb.mobile-login.org
 ceptebi.my-homeip.de
@@ -3590,6 +3609,7 @@ cevgerepilokigufere.club
 cex9fo17tyc4glmylk.live
 cexaca1409.site
 ceydacicek.com
+ceydaflowers.com
 ceyhunturizm.com
 cez0624.site
 cez44313.site
@@ -3600,8 +3620,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -3612,6 +3632,7 @@ cezasesorgu.net
 cezasorgulama.blogspot.com
 cezasorgumaliye.com
 cezasorguyap.com
+cezza.site
 cf.douwen.me
 cfchk902834.workers.dev
 cfiunxbmdm.monster
@@ -4102,7 +4123,6 @@ dhsssrasc.site
 dhsssrasc.xyz
 difugol.com
 digitalbsvuru.xyz
-digitalcapitalboost.com
 digitalgov.autos
 digitalgov.boats
 digitalgov.bond
@@ -4120,7 +4140,6 @@ digitalinadresiyapi.xyz
 digitalmeyislemenu.work.gd
 digittal.cfd
 digittal.sbs
-diji-teb.my-homeip.de
 dijital-aldinaldin-kampanya.sbs
 dijital-aldinaldin-siparisver.sbs
 dijital-internetkampanya.duckdns.org
@@ -4128,6 +4147,7 @@ dijital-marketplus.duckdns.org
 dijital-turkiye.com
 dijitalbasvuru-kredi.sbs
 dijitalbasvuru-simdikampanya.duckdns.org
+dijitalborsa.online
 dijitalbuguneozel-kampanyasi.sbs
 dijitalgeliridarebaskanligi.com
 dijitalhizligiris-ziraatbireyselmobil.sbs
@@ -4366,6 +4386,7 @@ e-servisler10.sbs
 e-sozlesme.online
 e-sozlesmem.com
 e-store-tr.online
+e-sube-cepteteb-com-tr.my-homeip.de
 e-sube.cepteteb-online.com
 e-sube.hedefborsa.com
 e-sube.hpfon.com
@@ -4459,14 +4480,11 @@ edocusign.cepoffices.com
 edogrulama.online
 edosyabdk.com
 edosyaceza.com
-edosyadava.com
 edosyainfaz.org
 edosyakurum.com
-edosyasorgu.com
 edosyasorgulama.com
 edosyasorguyap.com
 edosyatalimat.com
-edosyauzlasma.com
 edv-mhrndval.com
 edvs-tapursvnnuszs.info
 eetyuursdrthnb.giize.com
@@ -4702,16 +4720,23 @@ emekli-cepteb.ddns.net
 emekli-cepteteb.my-homeip.de
 emekli-garanti.my-homeip.de
 emekli-promosyon.my-homeip.de
+emekli-promosyonlari.cloud
 emekli-teb-pro.my-homeip.de
 emekli-tebde.my-homeip.de
 emekli.my-homeip.de
 emeklilere-cepteteb-com.my-homeip.de
+emeklilere-promosyon.cloud
 emeklilerepromosyonw2824.myonlineportal.de
 emeklilerepromosyonw28242.myonlineportal.ch
+emeklilik-promosyonu.cloud
 emeklim-tebde.my-homeip.de
+emeklimaasbasvuru.com
 emeklirotasi.cyou
 emekliye-cepten.my-homeip.de
 emekliye-ceptetebde.my-homeip.de
+emekliye-ozel-promosyon-2026.myonlineportal.ch
+emekliye-ozel-promosyon.myonlineportal.ch
+emekliye-ozel-promosyonlar.myonlineportal.org
 emekliye-teb-promosyonu.my-homeip.de
 emekliyeozelpromosyon218922.myonlineportal.de
 emekliyeozelpromosyon21895.myonlineportal.de
@@ -4756,7 +4781,6 @@ enparamcekilis.ph
 enparamobilkampanyalari.ph
 enterkaitaelleme.sbs
 enuweveh.online
-enuygunsigorta.my-homeip.de
 enviiraandnevu.com
 enviiranndevuu.com
 envilerdesin.online
@@ -4830,6 +4854,7 @@ esorgumaliye.com
 esorgutr.org
 esou.bond
 espresssotalents.xyz
+esube-cepteteb-com-tr.my-homeip.de
 esube-qnbfinansbank.ph
 esube-teb-online.my-homeip.de
 esube.cepteteb-online.com
@@ -4888,6 +4913,7 @@ euyapevrak.com
 euyaphazine.com
 euyapkurum.com
 euyapmasak.com
+euyapsorgu.com
 euyaptakip.com
 euyaptr.com
 euzlasmabdk.com
@@ -4966,7 +4992,6 @@ eylulfirstlari.duckdns.org
 eylulflrsatlarl.com
 eylulflrsatlmiz.com
 eylulfrstgnleri.duckdns.org
-eylulkmpnykcmz.duckdns.org
 eylulllkmpnycs.duckdns.org
 eylulozelkmpnya.duckdns.org
 ezdata88.com
@@ -5182,7 +5207,6 @@ faizsizfinansman.cfd
 fakedooomm.duckdns.org
 falanfilanintermilan.sbs
 fallback-c2.rplix.cc
-fallosalsajens.co
 fameglidexa.info
 famehubfy.net
 fangtray.com
@@ -5428,7 +5452,6 @@ form-statonline-here.sbs
 form-viva.site
 forma-viva.com
 formbasvuruev.com
-formentor.klasna.solm.batrakossvkad.click
 formsayfasi.netlify.app
 forpeople.space
 forpickerpuck.org
@@ -5461,6 +5484,7 @@ freshis.biz
 freshkinu.com
 freshorbitlane.top
 freshsparkstudio.vip
+frjmzbjbhwvtdnsuodmu.supabase.co
 frjpql.info
 frntrs-analytics-863060591218.europe-west1.run.app
 frntrs-analytics.dedyn.io
@@ -5480,6 +5504,7 @@ frstkkklamnaa.com
 frstkklmn.com
 frstkmpny.shop
 frstkmpnysans.shop
+frstlabasvrkmnoy4121.online
 frstlarkmpnyybsvrr.kmpnyasvr3453.info
 frstlarkmpy21.sonnfrslatkmonya12554.info
 frstlarnosprsmyna1543.online
@@ -5665,6 +5690,7 @@ garantigucnakit.cloud
 garantihizli.duckdns.org
 garantihizlifinans.cloud
 garantihizlinakit.cloud
+garantiimobiill.duckdns.org
 garantikolaydestek.cloud
 garantikolayfinans.cloud
 garantikrediara.cloud
@@ -5741,11 +5767,13 @@ gedikyt.com
 geelburuagelsaldepodan2517.duckdns.org
 geimini.com
 geladerenlarden.duckdns.org
+gelalyildizlarda.duckdns.org
 gelbanaburadasendegelola.guru
 gelbrdanjal3694.duckdns.org
 gelburuagelaldepodan2297.duckdns.org
 geldealidngel1o1.duckdns.org
 geldivegidiceksadecezaman.sbs
+gelecekdegerleri.com
 gelecekfikirrotasi.com
 gelecekhedefleri.com
 gelendengidenden.duckdns.org
@@ -5847,12 +5875,12 @@ giperon.net
 gipulora-menaxosi.lol
 gir-vesile-ifade.casa
 girartiklanet.duckdns.org
-giresunilozelidare.cyou
 giris-cepte-teb.finansbul.online
 giris-islemler.teb.com.se
 giris-mobilde.online
 giris-mobile-teb.my-homeip.de
 giris-sekermenkul.pro
+giris-teb-cepsube.my-homeip.de
 giris-turkiye-gov-tr-translate-goog.translate.goog
 giris-ziraatmobile.com
 giris-ziraatmobile.online
@@ -5876,8 +5904,6 @@ gittigidiyor-calculations.ph
 gizaycicek.com
 gizemliaysubesindeyzbz.duckdns.org
 gizemlisubesindyz.duckdns.org
-gizlieyllkmpnysi.mywire.org
-gizlieyllkmpnysiwax.giize.com
 gizzcicek.com
 gjp9pfzq0nq1wit.icu
 glamourevive.com
@@ -5957,7 +5983,6 @@ goprizva.com
 gordugunherseyihemenal.xyz
 goriltebcan.cfd
 gorllhvleeglyronyyvr.buzz
-gorsite.online
 goshensorg.securemailencryptit.com
 goshshare.online
 gota.unaux.com
@@ -5991,7 +6016,6 @@ gratis-tr.sendreward.com
 gratis-tr.sophiemaslowski.com
 gratis.aarikpokras.com
 gratis.adblickgranos.com
-gratis.ask4tree.com
 gratis.benmook.com
 gratis.blohm.com
 gratis.bunkershub.com
@@ -5999,7 +6023,6 @@ gratis.cmogaming.com
 gratis.doordk.com
 gratis.fandomhousepress.com
 gratis.gerenna.com
-gratis.ghy3.com
 gratis.gscmec.com
 gratis.ianmaffett.com
 gratis.iynsed.com
@@ -6030,6 +6053,7 @@ grenight.com
 grentacarfilo.net
 grentacarkiralama.org
 grentakurumsal.com
+grentaotofilo.net
 grentarental.com
 grfine.cfd
 griok.com
@@ -6056,12 +6080,12 @@ gsrarackiralama.com
 gta6ciktigibi.duckdns.org
 gtaiscoming.rest
 guach.net
-guardiancapitalway.com
-guardiangrowthfunding.com
 gufesu.space
 gulusunbilebaskadir.xyz
 gumburgumburdom.com
 guncel24.pro
+guncelgiris1.abrdns.com
+guncelgiris2.abrdns.com
 guncelicerigimiz.abrdns.com
 guncellemezamani.abrdns.com
 guncelrehbermerkezi.net
@@ -6107,6 +6131,7 @@ guvenli-alisveris-hizmet.online
 guvenli-alisveris-hizmeti.org
 guvenli-alisveris-tr.online
 guvenli-basvuru.online
+guvenli-siparis-onay-15.sbs
 guvenli-siparisin-15.sbs
 guvenli-teslim.com
 guvenlial.online
@@ -6116,7 +6141,6 @@ guvenlibasvuru.online
 guvenlibbva.ph
 guvenlidogrulama.online
 guvenligiris.mobil-teb.online
-guvenlihavuzum2026.com
 guvenlihavuzun2026.com
 guvenlikontrol.online
 guvenliodeme-61.sbs
@@ -6126,6 +6150,7 @@ guvenliodemeget.online
 guvenliportal.online
 guvenlisepetim.site
 guvenotoydkpr.netlify.app
+guvenrent.com
 guvercinseverlergrubu.com
 guzel-certificateidcheck472984-servis.foxis.it
 guzel-servis-checkerid2985205.geobi.eu
@@ -6219,7 +6244,6 @@ haberler12628.sbs
 haberler12644.sbs
 haberler1267728.sbs
 haberler1269315.sbs
-haberler132423.sbs
 haberler1327234.sbs
 haberler1327634.sbs
 haberler1345621.sbs
@@ -6232,6 +6256,7 @@ haberler154232.sbs
 haberler154313.sbs
 haberler1564568.sbs
 haberler16572.sbs
+haberler16575228.sbs
 haberler1662151.sbs
 haberler167523.sbs
 haberler17427.sbs
@@ -6256,6 +6281,7 @@ haberler311534.com
 haberler323534.com
 haberler324874.sbs
 haberler3262343.sbs
+haberler3273428.sbs
 haberler411235.sbs
 haberler41289.sbs
 haberler4151231.sbs
@@ -6296,6 +6322,7 @@ hafta1o1geldi.duckdns.org
 haftalikyildiz1o1.duckdns.org
 haftaninfirsatliurunleri.sbs
 haftaninsokfirsatlari.duckdns.org
+haftaninyildizlari.duckdns.org
 haftaninyildizlari1o1devamet.click
 haftaninyildizlarigel.duckdns.org
 haftaninyildizlarisec.sbs
@@ -6320,12 +6347,14 @@ halkdijital.shop
 halkefeso.bot.cd
 halkfirsat.tech
 halkkoaperatifmarket.firstclasstaste.app
+halkkoopmarket.com
 halklimit.help
 halklimit.shop
 halklimits.online
 halkmarket.app
 halkmarketi.sbs
 halkolanmalko.club
+halkonay.cfd
 halkonay.sbs
 halkonay.tech
 halkooperatif.app
@@ -6423,6 +6452,7 @@ healthiron.space
 healthy.koeln-gastro.com
 healthy39.co
 healthy39.com
+hedefmenkul-d1vn58.app.builtwithrocket.new
 hedefon.hedefborsa.com
 hediye--burada.online
 hegeseodemesi.vercel.app
@@ -6462,6 +6492,7 @@ hemenislemlerm.lol
 hemenislmnktasia.net
 hemenkap.online
 hemenkapinda.duckdns.org
+hemenkiralafilo.com
 hemenkiralikavs.com
 hemenkontrolsagla.abrdns.com
 hemenltakns.at
@@ -6470,6 +6501,7 @@ hemenmarket.online
 hemenotokirala.net
 hemenotokiralama.net
 hemenotokurumsal.online
+hemenotomobilkirala.com
 hemenotomobilkiralama.com
 hemenportal.lol
 hemenportaldanislem.lol
@@ -6564,6 +6596,7 @@ hgsyklemelerde.duckdns.org
 hgsyklezmnipraykle.cfd
 hgykledme.cfd
 hhadssasdkasd.click
+hhg.bar
 hhhasstne.duckdns.org
 hhizli-gecis-baakiye-yukleme.web.app
 hhizli-gecis-bakiye-yukle.web.app
@@ -6638,7 +6671,6 @@ hizlgcsdldr.click
 hizlgecisbayniz.art
 hizlgecisiniziyukleyn.art
 hizlgecisistembakiyesi.web.app
-hizlgecisnyuklemesi.art
 hizli-bakiye-bayi.lol
 hizli-garanti-kredi.cloud
 hizli-gcsetiketbaksieyklry.web.app
@@ -6907,6 +6939,7 @@ hizliotoavs.com
 hizliotokirala.com
 hizliotokirala.net
 hizliotokiralama.net
+hizliotomuayenehizmetleri-svg.github.io
 hizlirnvdu.duckdns.org
 hizliservis-35bca7801b37.herokuapp.com
 hizlisgecisnayolsyukleyn.art
@@ -6959,7 +6992,9 @@ hmbdosya.org
 hmbmaliisler.online
 hmbmasak.org
 hmbmsk.org
+hmbodemeformu.com
 hmbportal.com
+hmbrandevu.com
 hmbsorgu.net
 hmbsorgu.org
 hmbuyap.com
@@ -7172,6 +7207,7 @@ icerikbizde.abrdns.com
 icerikbizle.abrdns.com
 icerikguncellemesi.abrdns.com
 iclsmcaicmaci.enyakinpastaci.online
+icmenkuldegerler.com
 icryo.uouso.net
 icumyry.online
 id45732.com
@@ -7229,8 +7265,6 @@ ilan-get-siparis.online
 ilan-getonay.online
 ilan-getonayi.online
 ilan-getsiparis.online
-ilan-hizmetim.online
-ilan-hizmetin.online
 ilan-islem.online
 ilan-islemi.online
 ilan-mobil.com
@@ -7243,6 +7277,7 @@ ilan-sepetleri-burda.com
 ilan-sepetlerimiz-burada.com
 ilan-siparis-servisi.online
 ilan-siparis-tr.online
+ilan-siparishzmetleri.sbs
 ilangetsiparis.online
 ilanguvenli.online
 ilanlarin-hemen-burada.com
@@ -7390,6 +7425,7 @@ infogyo.com
 infomankul.com
 infomenkuldegerler.com
 infomenkuldegerler.net
+infomenkulgiris.pro
 infomenkulyatirim.com
 inform.zapto.org
 informative-center.com
@@ -7717,6 +7753,7 @@ izlts-online.dnsup.net
 izootpqw.blogspot.com
 izotoasfds.blogspot.com
 iztaoawqw.blogspot.com
+j-gelecek.vip
 j-newstr2.vip
 j-newstr3.vip
 j-newstr4.vip
@@ -7735,6 +7772,7 @@ jalzzyx0yshobtq.icu
 jambojournal.org
 janasitype.online
 jansportturkiyeoff.com
+jatyhigopas.company
 javetodimi.online
 jdfsakdkasd.shop
 jdknsfjdksnfsd.com
@@ -7908,6 +7946,7 @@ kalakaldimdyorbirbasisma.sbs
 kalbimdesaklibirisin.xyz
 kalemmonst.duckdns.org
 kalskemnsner.duckdns.org
+kalwndkwn.gotdns.ch
 kalyanavaram.com
 kameran5459.duckdns.org
 kameran5554.duckdns.org
@@ -7948,6 +7987,7 @@ kamusorgusistemi.org
 kamve.cyou
 kaoqumini.com
 kapamyanalar1o1.duckdns.org
+kapi.teb.com.se
 kapida-9nr3s32-7msn3b2.sbs
 kapida-bk3m-8sn3k.sbs
 kapida-indcrm-kapida-isnrm.sbs
@@ -7978,7 +8018,6 @@ karacahappy.shop
 karacakitchen.homes
 karacaonlinetrs.shop
 karacaoutlet.homes
-karacasale.shop
 karacasaleonline.shop
 karacasales.shop
 karacasepet.homes
@@ -8051,7 +8090,6 @@ kecifang.net
 kecs66415.site
 ked2l10tklevhcukbe.live
 kedicik.org
-kediciksorgupaneli.online
 keensalmon.com
 keeperfillds.com
 keepislem.22web.org
@@ -8095,6 +8133,7 @@ kgmgovm.cfd
 kgmgovs.cfd
 kh0ex9rt5jezlkm.icu
 khoury-cgi.lvborses.net
+khpdenblnevrkbrda.me
 khsssras.sbs
 kibariyelafimiolur.duckdns.org
 kibrisacicek.com
@@ -8385,6 +8424,7 @@ kopermatfrklamlariiriin.blogdns.com
 kopermatfrklamlariiriind.blogdns.com
 kopermatfrklamlarriindd.dnsdojo.com
 kopetaftr-atifmarket.blogdns.com
+kopetaftr-atifmarketdq.blogdns.com
 koplafnmece.giize.com
 kopmarkts.is-leet.com
 kopmarktsss.groks-this.info
@@ -8432,6 +8472,7 @@ kredim-togg.com
 kredimvodafone.ph
 kredin-hazir-online.cloud
 krediniz-hazir-online.cloud
+krediradar.org
 kredts-mpay.online
 krekdsfsdcvncmndjf.shop
 kremlinpalacehotel.com
@@ -8482,6 +8523,7 @@ kurumkamu.org
 kurummahkeme.org
 kurumportal.org
 kurumsal-ziraatbank.com
+kurumsal-ziraatbankasi.com
 kurumsal-zirraatbank.com
 kurumsalfilom.com
 kurumsalkampanyalar.com
@@ -8655,6 +8697,7 @@ liva-fit.com
 liva-fit.net
 liveoakfarmsllc.com
 liveoakfarmsllc.net
+liveupdate.shop
 livingmist.com
 livingrouteing.xyz
 livoranx.com
@@ -8718,6 +8761,7 @@ logicnestaisolutions.org
 login-cep-teb-kredi.my-homeip.de
 login-cep-teb.finansmerkezi.online
 login-diplomaticportal.global-mfa.org
+login-edevlet-diplomatic.my-homeip.de
 login-facebook-facebook.blogspot.com
 login.aselsan-global.com
 login.e-disisleri.com
@@ -8818,6 +8862,7 @@ lyrynedokyb.online
 lz77311.site
 lzj.cn.ma
 lzsw15.com
+m-a101ceptefirsatburada.lol
 m-facebook-update-help.com.ph
 m-hrndal.cfd
 m-hrndval.cfd
@@ -8864,6 +8909,7 @@ mail-pmad-gov-pk-online.pages.dev
 mail.101-mobil-bugune-ozel-indirimler-tr-cep.duckdns.org
 mail.101harca.duckdns.org
 mail.binancehediyefirsati.duckdns.org
+mail.c1a2.top
 mail.crabserver.top
 mail.emvem.com
 mail.english.read-books.org
@@ -8954,6 +9000,8 @@ manusbymeta.com
 manusmeta.im
 manypeople.cfd
 mao.terh5.cn
+maplejournal.info
+marbasmenkulyatirim.com
 marentio.com
 marielsorgupaneli.online
 marinabaysandsapp.cyou
@@ -9013,6 +9061,7 @@ masakcezaportal.com
 masakdosya.org
 masakegm.com
 masakinceleme.com
+masakmahkeme.org
 masaksorgu.net
 masaktakip.com
 masakuyap.org
@@ -9032,8 +9081,10 @@ matjk.click
 matnas.xyz
 matrixinion.com
 maui-cocktailbar.com
+maverarent.com
 mavibeyazskorlar.click
 mavikent.digital
+mavikiyi.online
 mavikopru.gifts
 mavirota.gifts
 max-telemetry.online
@@ -9081,7 +9132,6 @@ meetfin.top
 meetonline.cam
 megafiloarackiralama.com
 megafiloarackiralama.org
-megthegullo.com
 megucemizol.online
 mehasrn.duckdns.org
 mehmetatws.blogspot.com
@@ -9170,6 +9220,8 @@ metareklamonline.sbs
 metax51c23x132.cfd
 metaxrkox23z.sbs
 metfelrandv.web.app
+metfilesgunlr.duckdns.org
+metgunfiles.duckdns.org
 metiscouncil.xyz
 metorekotekox312z.sbs
 metricsdashboard.cc
@@ -9190,7 +9242,6 @@ mflowsthai.homes
 mgsend.org
 mh-hstnrnd.cfd
 mh-rdvzmni.cfd
-mh1rsf0rm123.com
 mh3994khmesc.com
 mhbksdfs.art
 mhburdagln.shop
@@ -9202,7 +9253,6 @@ mheresrandevu.cfd
 mhesers.duckdns.org
 mhhhrrrrs.duckdns.org
 mhhsrrekaliye.lol
-mhhsrssbhsa.site
 mhhssaaakaliya.site
 mhhssaaakaliyc.site
 mhhssrraakaliya.lol
@@ -9219,6 +9269,7 @@ mhlerkherk234.duckdns.org
 mhmhmmrsms.click
 mhmrmermrems.duckdns.org
 mhmrmsrnzlerle.giize.com
+mhr-sfr.cfd
 mhr-sonlinex.sbs
 mhrdnve.cfd
 mhremhmsdfksdfkasfa.duckdns.org
@@ -9244,6 +9295,7 @@ mhrs.live
 mhrs.space
 mhrsadha.art
 mhrsafcxza.art
+mhrsaghas.art
 mhrsgad.art
 mhrsgfrgr.com
 mhrsgovtr.one
@@ -9286,6 +9338,8 @@ mhrsrandevulari.com
 mhrsrandevum-enabiz.online
 mhrsrandevumalo188.online
 mhrsrandevumgovtr.lol
+mhrsrandevumgovtr.online
+mhrsrandevumgovtr.site
 mhrsrandevumtr.club
 mhrsrandevumtr.com
 mhrsrandevumtr.net
@@ -9308,6 +9362,7 @@ mhrsrtrandevu.com
 mhrss-aps.online
 mhrssgovtr.lat
 mhrssgovtr.lol
+mhrssgovtr.online
 mhrssrandevumm.online
 mhrsxzcvzxc.com
 mhrxfrg.sbs
@@ -9325,6 +9380,7 @@ mhsdgsd.art
 mhsdhsfdh.art
 mhsglklamhr.cfd
 mhsglklarnvdu.cfd
+mhsmsmsmsmmm.xyz
 mhsmsmsmsmsms.xyz
 mhsmsmsmsmszz.xyz
 mhsraaggwa.cfd
@@ -9395,7 +9451,6 @@ mhsssrassa.live
 mhsssrassb.live
 mhsssrassc.live
 mhsssrassd.live
-mhsysndvuesa.site
 mhyklerdnvusm.cfd
 miboykr.xyz
 mibusare-yedolapi.lol
@@ -9425,7 +9480,6 @@ migros-tr.com
 migrosanal.github.io
 milliemlak.online
 milliteknolojiyatirimlari.pro
-mimecast-microsoft-teams-meeting.com
 mimi.saghirmohamed19.workers.dev
 minatalents.xyz
 minernewage.com
@@ -9604,7 +9658,6 @@ msws-updates.ddns.me
 msxf.info
 msxfweb.net
 mta-sts.mail.taoyuancun.com
-mtagununderkneyll.giize.com
 muayene.randsjvjad.store
 muayene.randvhsznstksmdf.store
 muayene.rndhvskjdkzsns.store
@@ -9745,6 +9798,7 @@ negan-service.com.tr
 negan-service.xyz
 negana.cc
 neihite.cc
+neimra.com
 neiropplive.com
 nelflix.com.tr
 nelminoska.giize.com
@@ -9788,7 +9842,6 @@ new.tesoji.com
 newapi.pro
 newblackage.com
 newforsiruisadd.ydns.eu
-newgnrylevbiitimi.giize.com
 newhlhla.giize.com
 newly1-iste64.cfd
 newminersage.com
@@ -9829,6 +9882,7 @@ nfnchxsza.com
 ng28jt.xyz
 ngfjhrdtge-51083.portmap.host
 ngofirsatttt.duckdns.org
+ngrfilo.online
 ngzzw.com
 nh0t9e.info
 niceer.net
@@ -10190,6 +10244,7 @@ oatahwed.shop
 obacicek.net
 obrgee.duckdns.org
 ocr.opusaccel.top
+ocsiberanayinaminakoyim.blogspot.com
 odeme-birim-10.sbs
 odeme-ilan-tr.online
 odeme-ilantr.online
@@ -10216,6 +10271,7 @@ ofsfdfsdfdsffvvs.shop
 ogrenipalabileceginizhakkiniz.sbs
 oi-ai.liveoakfarmsllc.net
 ojawezycyf.online
+ojijukih.online
 ojomebusycuc.online
 okacmntanesa.mywire.org
 okara.top
@@ -10236,6 +10292,7 @@ oluhugere-derlikoli.lol
 olycywumuhu.online
 omegasicurezzas.com
 omerfarukgun57.xyz
+omni-search.tech
 omt2sj.info
 omurluksorgupaneli.click
 on-pssword.com
@@ -10271,6 +10328,7 @@ online-alisveris-tr-mobil.duckdns.org
 online-alisveris-tr.alisverisburada.top
 online-alisveris-tr.cebindevar.top
 online-basvurular.com
+online-basvurular.online
 online-bilgisi.online
 online-cebteteb.my-homeip.de
 online-cep-teb-giris.my-homeip.de
@@ -10282,6 +10340,7 @@ online-get-siparislerimiz.com
 online-giris-adresi.sbs
 online-mobile-ozel-indirim-sepeti-cepte-tr.alisverisimizde-tr.store
 online-ozel-alisveris-sepeti-mobil-cep-tr.alissverisde.shop
+online-ozel-alisveris-sepetim.cebindeshop.store
 online-ozel-alisveris-tr.cebimde.store
 online-satislari-burada.com
 online-sepet-indirimi-tr.alisverissepeti.store
@@ -10296,11 +10355,11 @@ online-sozlesme.servisinguvenli-45.sbs
 online-teb.my-homeip.de
 online-trend.online
 online-urun-magzasi-alisveris.sbs
+online-urun-magzasi-satinal.sbs
 online.dokamacto.xyz
 online.esubedunyam.com
 online.teb.com.se
 onlineaanslag.com
-onlineakreklamlar.sbs
 onlinealisveris.live
 onlineapplicationamz.com
 onlinebilgilendirme.online
@@ -10362,6 +10421,7 @@ opusaccel.top
 oralbio.com.tr
 orange-co-bw.forum
 orayagidenlergelemediler.sbs
+orbit-rentacar.com
 orblynxora.info
 orbwavenet.com
 order.50perfume.ru
@@ -10369,6 +10429,7 @@ orders-amazon.com.advancedfences.com
 organix.hizmetler.temizlik.firma.korosnfnso.click
 organizeislers.click
 orhanlisubesindelerr.duckdns.org
+orientation.my-homeip.de
 orjinalbelge.com
 orjinaltoggyedekparca.com
 orkanfasdct.giize.com
@@ -10389,6 +10450,7 @@ oscertdegree.com
 oscofneuid.com
 osdksdsndsanmsd.shop
 ose.668ddf.cc
+osegibivy.site
 oshikaplan.giize.com
 osinigamiyor.cfd
 oskeyregister.com
@@ -10532,12 +10594,10 @@ palmiyesulttan.com
 palmyesultan.com
 palmyesultan.loan
 panel-sms.top
-panel.alwaysdata.net
 panelabi.top
 panelabi.xyz
 panelabi1.xyz
 panelabi2.top
-panelsorgu.buzz
 panelsorgu.online
 panelsorgu1.world
 panmusic.love
@@ -10588,6 +10648,7 @@ paribusponsorlugundacekilisim.online
 paribusponsorluhediyekampanyalari.online
 paribusponsorluhediyeler.online
 parinbugarantiakbankananinami.xyz
+parlak.digital
 parramguvendee.site
 parsrentcar.net
 parsrentcar.org
@@ -10685,10 +10746,8 @@ pazarama.siparis-detaylari.com
 pazarama.siparis-firsatim.com
 pazarama.siparis-kapinda.com
 pazarama.siparishizi.com
-pazarama.siparisimhizli.com
 pazarama.size-ozel-sepetiniz.com.tr
 pazarama.sizin-sepetleriniz.com.tr
-pazarama.urundetayi.com
 pbbs.cc
 pclnmkraver.giize.com
 pcsdkflyer.ca
@@ -10882,6 +10941,7 @@ promosyon-cepteteb-com-tr.my-homeip.de
 promosyon-isbanka.xyz
 promosyon-teb-com-tr.my-homeip.de
 promosyon-teb-com.my-homeip.de
+promosyon.teb.com.se
 promosyonbasvurum.online
 promosyonbasvurum.xyz
 promotion.storage-data.com
@@ -11138,6 +11198,7 @@ qwfqwfqfw124214.duckdns.org
 qwqeqeqweq.shop
 qwwqwqwqqw.duckdns.org
 qx7rv2m9.cfd
+qxaventhori.cyou
 qyhgf.com
 qzervanthryxellor.cyou
 r-rhberndv.cfd
@@ -11282,12 +11343,12 @@ reklamimgeldi.sbs
 reklamkristel.sbs
 reklamlaronlineak.sbs
 reklammeklamyokkk.sbs
-reklammetaonline.cfd
 reklamsitesi.click
 reklomonline.cfd
 rekokekosserrt.sbs
 relaxquery.space
 relay.seopulsepro.sbs
+release-whatsapp.icu
 relklam.cfd
 remark.tanktvvip.com
 remekehe.duckdns.org
@@ -11454,7 +11515,6 @@ ruhsuzpanel1.website
 ruhsuzpanel10.site
 ruhsuzpanel2.click
 ruhsuzpanel2.shop
-ruhsuzpanel2.site
 ruhsuzpanel2.website
 ruhsuzpanel26.click
 ruhsuzpanel3.website
@@ -11506,6 +11566,7 @@ s-getguvenlisigortaodemeleriniz.duckdns.org
 s-guvendesigortaodemeleri.duckdns.org
 s-guvendesigortaodemeleriniz.duckdns.org
 s-guvenli-sozlesme-birimi.com
+s-guvenlikaskosigortaodemenoktalarin.duckdns.org
 s-guvenlikaskosigortaodemenoktaniz.duckdns.org
 s-guvenlimuhasebeodeme.com
 s-guvenlimuhasebeodemebirimi.com
@@ -11637,6 +11698,7 @@ sahibinden-get.guvenle-ode-15.sbs
 sahibinden-get.guvenle-ode-20.sbs
 sahibinden-get.guvenle-ode.sbs
 sahibinden-get.guvenli-siparis-onay-10.sbs
+sahibinden-get.guvenli-siparis-onay-15.sbs
 sahibinden-get.guvenliodeme-61.sbs
 sahibinden-get.guvenliodeme-62.sbs
 sahibinden-get.hementeslimatlar.com
@@ -11657,9 +11719,9 @@ sahibinden-get.islemsepetleri-45.sbs
 sahibinden-get.jethizmetin2-ru.online
 sahibinden-get.kargoilesiparis.com
 sahibinden-get.mobilguvenle.sbs
-sahibinden-get.mobilsepetlerim1.com
 sahibinden-get.mobilservis-25.sbs
 sahibinden-get.mobilservis-26.sbs
+sahibinden-get.mobilservis-92.sbs
 sahibinden-get.mobilservisler-35.sbs
 sahibinden-get.mobilservisler-62.sbs
 sahibinden-get.mobilservisler-63.sbs
@@ -11757,8 +11819,6 @@ sahibinden-paramguvende.getilan.online
 sahibinden-paramguvende.guvenli-alisveris-tr.online
 sahibinden-paramguvende.ilan-detayi-tr.online
 sahibinden-paramguvende.ilan-getonay.online
-sahibinden-paramguvende.ilan-hizmetim.online
-sahibinden-paramguvende.ilan-hizmetin.online
 sahibinden-paramguvende.ilan-siparis-servisi.online
 sahibinden-paramguvende.ilan-siparisim.online
 sahibinden-paramguvende.servis-hizmet.online
@@ -11830,6 +11890,7 @@ sahibindenarap.com
 sahibindencom.ileservishizmetleri.com
 sahibindendestekkasko.com
 sahibindenekstra.com
+sahibindenget.ilan-siparishzmetleri.sbs
 sahibindengets.ileservishizmetleri.com
 sahibindeniletisimdestek.com
 sahibindeniletisimkargo.com
@@ -12036,6 +12097,7 @@ sepettefrstkacmaz.duckdns.org
 sepetteonline.online
 sepetx.online
 sepsslsdi.com
+sequi-repellat-non.top
 seras.s.gy
 serenthorneglen.com
 serenvo.cyou
@@ -12161,19 +12223,18 @@ signinoptions.com
 sikavemo-durepali.lol
 silacicek.com
 silkhavenkaiellc.com
-silvacheck.com
 silverbullet.icu
 simdiarabakiralama.com
 simdiarackiralama.com
 simdibenianliyormusun.sbs
 simdiotokirala.com
 simgecicekcilik.com
-simplehomeskills.com
 simpstti.net
 sinegolimisayu.giize.com
 sinemcicekcilik.com
 sinirlisayidayagsatisi.sbs
 sioparisethemenkapnda5844.duckdns.org
+siparis-detaylari.com
 siparis-get-ilan.online
 siparis-get-servis.online
 siparis-guvende.online
@@ -12193,6 +12254,7 @@ siparis-teslimat.com
 siparis-tr.online
 siparisguvenli.online
 siparisim-guvenli.online
+siparisimkargo.com
 siparisimtakip.com
 siparisin-guvende.com
 siparisinadresi.com
@@ -12210,6 +12272,7 @@ siskopiyasadaaa.xyz
 sistemer.sbs
 sistemlerdenol.duckdns.org
 sistemqnbiades.duckdns.org
+sit-nulla-dicta.top
 site-kelthra.life
 site-novnew18.com
 site-velnora.cyou
@@ -12270,7 +12333,6 @@ sizleristedilerbizlerdeyapmisbulunduk.sbs
 sizleristerbizleryapmakmecburiyeti.sbs
 sizleristersinizdebizleryapmazmiiyiz.sbs
 sizlerleburadayiz.duckdns.org
-sizvarsakbizvarizbizsetisaglariz.sbs
 sjdhshshahshahdhh3131sbdbsb.sbs
 sk.4n6wgt.info
 sk.7yp9nc.info
@@ -12495,7 +12557,6 @@ sorgupaneli.info
 sorgupaneli.life
 sorgupaneli.my
 sorgupaneli.rest
-sorgupaneli.world
 sorgupaneli1.click
 sorgupaneli1.world
 sorgupaneli1.xyz
@@ -12645,8 +12706,6 @@ stableroot.digital
 stackpathcloud.com
 staging.knskjb.info
 stanbicfinanceug.com
-stanley15.shop
-stanley20.shop
 star-boostmedia.com
 stark-meet.online
 stark-meet.website
@@ -12699,6 +12758,7 @@ sube.internet-cepteteb.com
 subeislemler-akbank.vg
 subekmpnygunu.duckdns.org
 subem-b-v-a.my-homeip.net
+subem-teb.my-homeip.de
 subem.cepteteb-online.com
 subemdunya.com
 subesizmobilekranlari.duckdns.org
@@ -12932,6 +12992,7 @@ tarmskop.neat-url.com
 tarmyonlf.blogdns.com
 tarmyonmsdddd.blogdns.com
 tarrinessooes.info
+tasarix.online
 tasarla-togg.com
 tascredit-pay.com
 taspectra.com
@@ -13015,7 +13076,6 @@ teb-emek-pro.my-homeip.de
 teb-emekli.internet-subesi.site
 teb-emeklilik-promosyon-mobil.myonlineportal.de
 teb-emeklisin.my-homeip.de
-teb-emekliye.my-homeip.de
 teb-f-i-r-s-a-t-l-a-r-i.my-homeip.de
 teb-internet.mobil-bankacilik.site
 teb-mobil.internet-subesi.site
@@ -13129,6 +13189,7 @@ tewiascomp.blog
 teyfikoglu.com
 tf.iasxa3.info
 tfb75yh777mc9yg8q53xk9.org
+tfgistanbul.co
 tfnhcmdh.click
 tg.proxy
 tg.quickkey.cc
@@ -13200,6 +13261,7 @@ tkkoopalisveris.app
 tkkooponline.vercel.app
 tkoiasngfsafs.cfd
 tkoop.com.tr
+tkoop.cyou
 tkoop.hizlifirsatim.com
 tkoopjet.sbs
 tkoopmarket.app
@@ -13251,6 +13313,7 @@ togg.top
 togg.wiki
 toggbasvuru.com
 toggkampanya.com
+toggkredibasvurum.netlify.app
 toggmobilite.autos
 toggmobilite.com
 toggreserve.com
@@ -13402,6 +13465,7 @@ tradingideasfromai.com
 tradliye.com
 traffic-analyzer.net
 trafikcezasiodeme-com.translate.goog
+trafitec.cc
 trailcrownllc.com
 tralkegr.duckdns.org
 tramdarsa.net
@@ -13469,6 +13533,9 @@ trendyolshop.one
 trendyool.cc
 trendyooll.com
 trendyooll.shop
+trendyyool.com
+trenndyool.com
+trenndyooll.com
 Trentyolgift.com
 trhazinemaliye.org
 trhisseborsalari.com
@@ -13478,7 +13545,7 @@ tridaribirim.org
 tridariceza.org
 tridarikurum.org
 trident-sip-filter.ngrok-free.dev
-trinstroisbank.com
+tridentgolfperformance.com
 trip3.top
 trixsolvesxa.shop
 trjdsh2151adf.duckdns.org
@@ -13501,6 +13568,7 @@ tronenergy.space
 troy-starcn.com
 trptt-gov.eu.cc
 trpttgov.eu.cc
+trrendyool.com
 truenorth-yachts.com
 trukcnaonscas.ooguy.com
 trulitesupport.com
@@ -13519,12 +13587,12 @@ trzlraalislemmenu.duckdns.org
 ts5025.cc
 tt.8s.lv
 tt89.xyz
-ttclid.lol
 ttdenkampanyalarbasladi.site
 ttdenkampanyalareylulayinda.site
 ttes.szfeisi.com
 ttilettilettilettile.site
 ttileyeniliklerveyenilik.site
+ttileyeniliklerveyenilikler.site
 ttiyigunleriyiseneler.site
 ttkl.cc
 tttnnyrsrtyllknklll.com
@@ -13609,6 +13677,7 @@ turkspace.online
 turkticaret-servis-idcheck8820137.diars.it
 turkticaret-servis-managerid9274290.amicibassottoclub.it
 turna-tr.com
+turnaklceosa.giize.com
 turnatr.com
 turnclass.xyz
 turvearacbakim.site
@@ -13640,6 +13709,7 @@ tuvturk.co
 tuvturk.sbs
 tuvturk.sendreward.com
 tuvturkaracmuaynehzmtlermi.web.app
+tuvturkerklakskfg.xyz
 tuvturkklakskfa.xyz
 tuvturkrandevu.ink
 tuvturkrandevumuayene.com
@@ -13686,6 +13756,7 @@ twnic.top
 txjb8n.info
 tymub.com
 tyunvkfmc.com
+tzqrmubxuluyccmiialf.supabase.co
 u.97rich.vip
 u.ddns.me
 u0.txjb8n.info
@@ -13729,7 +13800,6 @@ ugurlusbsndeyz.duckdns.org
 uhggsdgdsggdgshdsgdsusd.site
 uhugudere-redeteye.lol
 uhukalami.duckdns.org
-ui-wire.com
 ui.ilz3zt.info
 uiccvbk.click
 uj.uml1yy.info
@@ -13792,7 +13862,6 @@ urundetay-sepet-15.sbs
 urundetay-sepet-25.sbs
 urundetay-sepet-30.sbs
 urundetay-sepet-35.sbs
-urundetayi.com
 urunguvende.online
 urunlerdekampanyalar.duckdns.org
 urunlerin-online-satisi.com
@@ -14105,6 +14174,7 @@ vvvvvvvvvv1212.com
 vwyitsensorjieho.com
 vywerytav.world
 vz.qrdzsq.info
+vz14e.site
 vz7877s.site
 vzz4777.site
 w122411-64886.portmap.host
@@ -14167,6 +14237,7 @@ web-online-alisveris.sbs
 web-online-kampanya.sbs
 web-online-siparis.sbs
 web-shop-tr.online
+web-simdisipariskapinda.sbs
 web-siparis-kampanya.sbs
 web-siparis-olusturma.sbs
 web-siparis-online.sbs
@@ -14174,6 +14245,7 @@ web-siparis-ver.sbs
 web-sipariskampanya.sbs
 web-sipariskapindahemen.duckdns.org
 web-siparislerim.sbs
+web-siparisodemeleri.duckdns.org
 web-tr-islemler-get-alisveris.online
 web-tr-islemler-getalisveris.online
 web-tr-islemlerim-getalisveris.online
@@ -14228,6 +14300,7 @@ whatsappsdzuan.cfd
 whistlesong.xyz
 who-ripped-one.direct.quickconnect.to
 wibu-bau-bawang.online
+wicazuroly.world
 wildwoodoutfitters.org
 wimbral.digital
 wincorpupdates.com
@@ -14292,7 +14365,6 @@ world-captain-dextt.cyou
 world-captain-dextt.xyz
 world-captain.cyou
 world-captain.xyz
-worldbulletin.blog
 worldofmusic-tk--canli-u6d10to3.web.app
 worldofmusic.web.app
 worldplex.live
@@ -14369,6 +14441,7 @@ www-at-ayricalik-tb.myonlineportal.ch
 www-atbde-ayricalik-dunyasi.myonlineportal.ch
 www-atime-zonetb-cepte.myonlineportal.ch
 www-aurtb-webtan-cptayrica.myonlineportal.ch
+www-available-cepttb-weptan.myonlineportal.ch
 www-avr-cep-web.myonlineportal.ch
 www-ayicalikla-dolu-tbc.myonlineportal.ch
 www-ayri-calik-tb-on.myonlineportal.ch
@@ -14493,6 +14566,7 @@ www-etkitb-cepte-ayrica.myonlineportal.ch
 www-extend-time-tbcpt.myonlineportal.ch
 www-extend-time-tbde.myonlineportal.ch
 www-fasttb-cepte-ayrica.myonlineportal.ch
+www-generatb-cepte-ayrica.myonlineportal.ch
 www-guvtb-cpt-weptant.myonlineportal.ch
 www-helptb-cepte-ayrica.myonlineportal.ch
 www-heptecp-ayicalik-tvb.myonlineportal.ch
@@ -14697,6 +14771,7 @@ xs-domain45.cfd
 xsadcasyiwaiwai.top
 xsjyt.buzz
 xss.xs1.ccwu.cc
+xtancoskanmsa.gleeze.com
 xtmx.cc
 xu59ur.info
 xuenoerlingeriellc.net
@@ -14793,6 +14868,7 @@ yemektarifleri.shop
 yenerscreation.com
 yenibasvurumerkezi.cfd
 yenibbvuislemenu.linkpc.net
+yenibolge.online
 yenicanreklam.sbs
 yenidegermerkezi.com
 yenidom1.shop
@@ -14801,6 +14877,7 @@ yenievl.com
 yenievlerimvekonutm.baby
 yenifrslart.prmsynkmpn53.online
 yenigarantiislemenu.linkpc.net
+yeniiyilkmnpyabasvr1245.online
 yeniiyilprmsynnkmpnyakred42.online
 yenilenenbiz.abrdns.com
 yenilenenislemler.abrdns.com
@@ -14847,6 +14924,7 @@ yilbasinaozelkmpya.9821bsvrkmpnya.online
 yildirimcicek.com
 yildirimfilorentacar.com
 yildirimgroup.online
+yildizhaftasiburda.duckdns.org
 yildizlarsscd.cfd
 yildora.live
 yildzfirstdunyasi.duckdns.org
@@ -14866,7 +14944,6 @@ yklemelrhzlihgs.cfd
 yklemenkthgs.com
 yklemgsdr.cfd
 yklemlrhzlicaypin.cfd
-ykleodmehgs.cfd
 ykleozmnhgsde.cfd
 yklesrglhgs.cfd
 yklmednsnrhgs.cfd
@@ -15029,7 +15106,6 @@ zeguzysu.online
 zehrasoftdanismanlik.space
 zekoma-rupilo.lol
 zeloriaquadsok.com
-zeluspanel.art
 zeluspanel.online
 zeluspanelveriyoruz.click
 zen3bet.shop
@@ -15061,7 +15137,6 @@ zinciretkinlik.online
 zion-pulse.com
 zipfiloarackiralama.com
 zir-bank-turkiye.top
-ziraa-t-login-int.my-homeip.de
 ziraat-ban-emekli.my-homeip.com
 ziraat-bank-giris.online
 ziraat-banka-mobil.my-homeip.com
