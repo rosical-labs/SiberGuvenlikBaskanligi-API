@@ -2655,6 +2655,7 @@
 10100kampanya.duckdns.org
 10101001-1111-11.cloud
 1010101-11111.cloud
+101010100101001101001.duckdns.org
 101010101-111222.cloud
 10101010111.cloud
 101010119111333.cloud
@@ -4509,6 +4510,7 @@
 124-125-1-2-1.online
 124-125-1-2-1.shop
 124-178-157-1-2.online
+1240102412.gotdns.ch
 124123451256789.online
 124124121.sbs
 124124124.duckdns.org
@@ -42254,6 +42256,7 @@ aktuel-a1o1-urun-bunlar.store
 aktuel-aldin-aldin.com.tr
 aktuel-altus.com.tr
 aktuel-ayuzbirmarketleri.com
+aktuel-bim-bim.duckdns.org
 aktuel-c101.com.tr
 aktuel-cepte.b-cdn.net
 aktuel-cepte.com.tr
@@ -55442,6 +55445,7 @@ asrfta.nichesite.org
 asrhd.com
 asri-as-alt-a.myonlineportal.ch
 asrinprojesi.com
+asrinprojesi.org
 asrinprojesibasvuruekrani.org
 asrinprojesibasvuruekrani.vip
 asrinprojesigeldi.com
@@ -58260,6 +58264,7 @@ avisturkiye.online
 avisturkiye.org
 avisturkiye.website
 avisturkiye.xyz
+avisturkiyekirala.com
 avisturkiyekiralama.online
 avisturkiyem.com
 avisturkiyes.online
@@ -80732,8 +80737,8 @@ birgunvkf.com.tr
 birgunvkf.site
 birgunyardim.biz
 birgunyardim.com.tr
-birgunyardimvakfi.com.tr
 Birgunyardimvakfi.com.tr
+birgunyardimvakfi.com.tr
 birgunyardimvakfi.org
 birgunyardimvakfi.xyz
 birgunyardmvkf.com.tr
@@ -130182,6 +130187,7 @@ digital-acik.online
 digital-akbank.com
 digital-apps.store
 digital-call.com
+digital-cepteteb.my-homeip.de
 digital-continuously.at.ply.gg
 digital-de-acik.site
 digital-deniz.net
@@ -135962,8 +135968,8 @@ downloads.softupdate-online.top
 downloads.trendav.vip
 downloadsbeta.com
 Downloadsbeta.com
-downloadstep.com
 Downloadstep.com
+downloadstep.com
 downloadsvc.publicvm.com
 downlying.com
 downparwaswith.com
@@ -136668,8 +136674,8 @@ drkdvletedvl.online
 drkdybtkwc.com
 drkernsskincare.com
 drkgarantibasvrularim.info
-drkgatevservicceoffice.net
 Drkgatevservicceoffice.net
+drkgatevservicceoffice.net
 drkinvadido.ddns.net
 drkkwtrkbsvrur.com
 drkmnedvvlttbsvuru.info
@@ -154107,10 +154113,10 @@ emdlkvrgilerim.net
 emdrk.ddns.net
 emdtr.com
 eme2ci.duckdns.org
-emeditorde.com
 EmEditorde.com
-EmEditorgb.com
+emeditorde.com
 emeditorgb.com
+EmEditorgb.com
 emeditorjp.com
 EmEditorjp.com
 emedoo.ddns.net
@@ -175280,6 +175286,7 @@ forwdndjdjkskskreedsixcoonnd.net
 forweb-online-islemler-kart-kesintileri-e-basvuru-sayfasi.xyz
 forweb-online-islemleri-e-basvuru-sayfasi-platform-giris.xyz
 forweb.ink
+forwed.my-homeip.de
 forwerding.my-homeip.de
 forwhwhenforfor.ru
 forworks.duckdns.org
@@ -259151,8 +259158,8 @@ katilimkuveytturksayfamizbizim.com
 katilimkvyttrksorgulama.online
 katilimlabuyilkazan.com
 katilimlafirsatzamani.com
-Katilimlakazanmavakti.com
 katilimlakazanmavakti.com
+Katilimlakazanmavakti.com
 katilimlar-burada.com
 katilimlarbasladi.com
 katilimlarcep.online
@@ -267490,6 +267497,7 @@ kopernikzx.xyz
 kopest.pl
 kopetaftr-atifmarket.blogdns.com
 kopetaftr-atifmarketdq.blogdns.com
+kopetaftr-atifmarketdqqg.blogdns.com
 kopfscaw.wiki
 kopgel.eu
 kopgelbunlarisepettenkapgit.shop
@@ -280049,8 +280057,8 @@ lzmmxrlllm.net
 lzmmxrlllxmmxxm.net
 lzmmxrlllxxxm.net
 lzmmxrmzrmdlllmxr.blogspot.com
-Lzmnelemenemndeyklme.net
 lzmnelemenemndeyklme.net
+Lzmnelemenemndeyklme.net
 lzmr-immykle.com
 lzmr-ykklebbkkyy.net
 lzmr-ykleexmtc.net
@@ -281099,8 +281107,8 @@ macos-browser-update-5y.pages.dev
 macos-browser-update-9n.pages.dev
 Macosapp-apple.com
 macostutorial.com
-macosxappstore.com
 Macosxappstore.com
+macosxappstore.com
 macperformancetools.com
 macprograms-pro.com
 macriftan.rf.gd
@@ -286369,6 +286377,7 @@ maylnk.gq
 maylsflrsatlari.duckdns.org
 maylsflrsatlarlerohestia1701.duckdns.org
 maymanah.zapto.org
+maymar.store
 maymaychihai.com
 maymcdonald124.xyz
 maymikaerd.buzz
@@ -293019,6 +293028,7 @@ mobil-giriiss-online.cfd
 mobil-giris-aidatlatedevletgovtr.com
 mobil-giris-ak.sbs
 mobil-giris-bnka.sbs
+mobil-giris-cepteb.my-homeip.de
 mobil-giris-garantim.com
 mobil-giris-guvenlisatinal.com
 mobil-giris-islemlerim-portal.tk
@@ -296526,6 +296536,7 @@ moodycanoe.top
 moodydeterrent.top
 mooerapp.ga
 MoOHyAYeuaut2scr.ddns.net
+mooibldeni.duckdns.org
 mooliman.com
 moom99.ddns.net
 moomoo-secs-en.com
@@ -305174,8 +305185,8 @@ netobe0abc65628e.duckdns.org
 netoftime.com
 netolr.fanclub.rocks
 netorbit.sbs
-Netovrema.pw
 netovrema.pw
+Netovrema.pw
 netoyun.org
 netpairbxiardrop.com
 netpapara.com
@@ -305655,8 +305666,8 @@ newdirectionhub.org
 newdiv.sbs
 newdnq1xnl9.life
 newdnstwinks.duckdns.org
-Newdomainfortesteenestle.com
 newdomainfortesteenestle.com
+Newdomainfortesteenestle.com
 newdomdme.online
 newdonutsforyou.top
 newdown.xiaoxiaor.cn
@@ -308743,8 +308754,8 @@ nopanel.pics
 nopanel.run
 nopanel.sbs
 nopanel.shop
-Nopanel.site
 nopanel.site
+Nopanel.site
 nopanel.store
 nopanel.top
 nopanel.xyz
@@ -309329,6 +309340,7 @@ nowosci-pl.cloud
 nowose.com
 nowpetrochemical.top
 nowprobisd-htchekid.com
+nowsatap.top
 nowscoop.site
 nowsmartinfo.online
 nowsmartmodern.online
@@ -312971,8 +312983,8 @@ obn.ddns.net
 obn5zrys.duckdns.org
 obnalinfo.ru
 obnovintfx.help
-Obo.videocenter.org
 obo.videocenter.org
+Obo.videocenter.org
 obogtec.quest
 oboh.ddns.net
 obomita.ddns.net
@@ -359855,8 +359867,8 @@ roseslot.top
 rosetta.cn
 rosetta.top
 rosettahome.cn
-rosettahome.top
 Rosettahome.top
+rosettahome.top
 roshanpackages.store
 roshansanthalia.com
 rositaoy.space
@@ -369124,8 +369136,8 @@ sanalavmp-ttmarket.com
 sanalbasvuruolustura.cloud
 sanalbireysel-ziraat.website
 sanalcilar.online
-Sanalcilar.org
 sanalcilar.org
+Sanalcilar.org
 sanalcilarsystem.pro
 sanalcilarsystems2.pro
 sanalclar.site
@@ -371594,8 +371606,8 @@ seahorsemethod.com
 sealake.info
 sealfort.top
 sealightx.com
-seallysl.site
 Seallysl.site
+seallysl.site
 sealmramazzn.com.tr
 sealmramazzn.online
 sealmramazzn.xyz
@@ -376492,8 +376504,8 @@ servicedelivery.ddns.net
 servicedeliverypost.ddns.net
 servicedisneypay.ddns.net
 servicedlivery.ddns.net
-Servicedny.site
 servicedny.site
+Servicedny.site
 servicedoc-kg.com
 serviceexpress.hopto.org
 servicefor8.com
@@ -398224,8 +398236,8 @@ support.us05web-zoom.forum
 support.us05web-zoom.pro
 support.video-meeting.online
 support.video-meeting.xyz
-support.vmphere.com
 Support.vmphere.com
+support.vmphere.com
 support.worldupdate.live
 support01beserver.ddns.net
 support0b4.ddns.net
@@ -402344,6 +402356,7 @@ tarmkopmafrketonl.blogdns.com
 tarmkopmeratflndmrleri.does-it.net
 tarmkpmarkonlin.blogdns.com
 tarmkpmarkonlinsg.from-ok.com
+tarmkpmarkonlinsggq.dyndns-remote.com
 tarmksdonlnsddgf.dontexist.com
 tarmlkbayi.net
 tarmlkbayim.net
@@ -405376,6 +405389,7 @@ techverseasx.world
 techvibeszone.xyz
 techvisit.info
 techvyzone.com
+techw.eu.cc
 Techwach.com
 techwhose.com
 techwisenetwork.com
@@ -411863,6 +411877,7 @@ tokengiveaway.in
 tokenhediyebasvurusorgulapaributeknoloji-com.tk
 tokenhediyebasvurusorgulapaributeknolojic-om.tk
 tokeninstall.top
+tokenmerkezi.online
 tokenomic.itsaol.com
 tokenprbshibadogehediyebasvuruparibu-com.tk
 tokenpuzzle.top
@@ -430296,8 +430311,8 @@ update.flash-installers.com
 update.gdrives.top
 update.githubtestbak.workers.dev
 update.heroisshit.com
-Update.hobiter.com
 update.hobiter.com
+Update.hobiter.com
 update.iap5u1rbety6vifaxsi9vovnc9jjay2l.com
 update.ictdp.com
 update.inet2.org
@@ -437839,8 +437854,8 @@ vcxhncjs.click
 vcxmasdvt-dvsat.com
 vcxrefgfvd.xyz
 vcxxbvckvh.duckdns.org
-vcxzlsdfvt-dvvt.com
 Vcxzlsdfvt-dvvt.com
+vcxzlsdfvt-dvvt.com
 vcynxdtcsb.duckdns.org
 vcyuerrsrtdiaah.cn
 vczdnkirmiziallna.click
@@ -454683,6 +454698,7 @@ www-coms-cpte-tb.myonlineportal.ch
 www-convtb-cepte-ayrica.myonlineportal.ch
 www-copyrightlnstagram.cf
 www-cpt-ayrclk-tb.myonlineportal.ch
+www-cptcentrum-weptan-ayrica.myonlineportal.ch
 www-cpte-ayricalik-tb.myonlineportal.ch
 www-cpte-mark-tbde.myonlineportal.ch
 www-cpte-porty.myonlineportal.ch
@@ -473085,6 +473101,7 @@ yeniyni3.net
 yeniyni4.net
 yeniyni8.net
 yeniyni9.net
+yeniyol.digital
 yeniyuvam.click
 yeniyuzyillions.org
 yenizamanlarvakfi.com
@@ -474226,6 +474243,7 @@ yildizlaragoturbiziabe.asia
 yildizlaraltindasinema.pro
 yildizlararasi3d.xyz
 yildizlararasihikayelerveuzaygemileri.xyz
+yildizlardabuhafta.duckdns.org
 yildizlardabuhafta1001.com
 yildizlardabuhaftaa.com
 yildizlardahaftaninb.sbs
@@ -477621,6 +477639,7 @@ yuzbirkapindaaldinaldinn.store
 yuzbirklimafirsati.com
 yuzbirklimafirsatlargiris.com
 yuzbirklimafirsatlarigiris.com
+yuzbirlehayat.duckdns.org
 yuzbirmagazalarim.com
 yuzbirmarket.com
 yuzbironlinefirsatlar.com
