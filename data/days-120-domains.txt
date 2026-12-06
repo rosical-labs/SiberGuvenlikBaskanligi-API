@@ -2832,7 +2832,6 @@ aselcicekcilik.com
 aselsan-ai.sbs
 aselsan-platform.shop
 aselsan-soft-com.pages.dev
-aselsan-system.com
 aselsan-tr.top
 aselsan-trade.co
 aselsan.live
@@ -3359,7 +3358,6 @@ basvurusayfan1453.sbs
 basvurusistem.abrdns.com
 basvurusistemi.abrdns.com
 basvurusistemim.abrdns.com
-basvurusitesi-production.up.railway.app
 basvurusu-kiraliktoki.com
 basvurutokievler.com
 basvuruyeri.biz
@@ -4526,8 +4524,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-Cezainfaz.org
 cezainfaz.org
+Cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -12279,7 +12277,6 @@ merkezi-sozlesme-islemleri.com
 merkeziadeveyatirim.com
 merkeziiprmsynnfrstlarrbsvrr.art
 merkezinkayit.abrdns.com
-merkeziyetsizbasvuru.com
 merkeziyetsizkayit.abrdns.com
 merkezlerkayit.abrdns.com
 merkezlisistem.com

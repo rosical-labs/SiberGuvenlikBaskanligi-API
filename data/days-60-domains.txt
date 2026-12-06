@@ -138,7 +138,6 @@
 101-extra-sadece-bugune-ozel-mobil-cep-tr.siparis.top
 101-extra-sadece-bugune-ozel-mobil-indirim-sepeti-trend.websepet-tr.online
 101-extra-sadece-bugune-ozel-mobil-indirim-sepeti.sepetteindirim.online
-101-extra-sadece-bugune-ozel-mobil-indirim-vakti-tr.bilgisel-cepte.online
 101-extra-sadece-bugune-ozel-mobil-shop-urunleri-sepette-tr.buys-shop.site
 101-extra-sadece-bugune-ozel-mobil-trend-alisveris-sepeti-tr.bilgimsepette.online
 101-extra-sadece-bugune-ozel-mobil-urun-indirim-sepetleri-tr.trend-cepte.site
@@ -209,7 +208,6 @@
 101-mobil-ozel-alisveris-tr.search-tr.online
 101-mobil-sadece-bugune-ozel-alisveris-indirim-sepetleri-tr.trendextraa.online
 101-mobil-sadece-bugune-ozel-indirim-fiyatlari-cepte-tr.sepetbilgisi.online
-101-mobil-sadece-online-ozel-alisveris-sepeti-tr.indirimkapinda.online
 101-mobil-sadece-online-ozel-tr.cebindevar.top
 101-mobilde-extra-sadece-bugune-ozel-alisveris-indirimi-tr.extraplus-tr.online
 101-mobilde-sadece-online-ozel-alisveris-indirimleri-tr.payssepet.site
@@ -1054,7 +1052,6 @@ abn3l8febkskxmce0tat6ide.store
 absntmartnremy.giize.com
 abuceke.world
 abuwohig.world
-abuzbiirharcabitmez.duckdns.org
 accenture.international-interviews.com
 account-sync-data.com
 accounts-bvets-au.cncsinks.com
@@ -2058,7 +2055,6 @@ binance-turkiye.com
 binancebi.com
 binancedigitalltd.com
 binancehediyefirsati.duckdns.org
-binfrstlariekm.duckdns.org
 bir-sigortam-nas-check-20261018.birsigortam-net-tr.workers.dev
 bir074.site
 birbakmissinsepetedolmus.sbs
@@ -7631,8 +7627,6 @@ parayladiploma.com
 parcaofisi.net
 parcelaramex.ink
 parcelaramex.xyz
-paribuaraba-burada.info
-paribuaraba-yakala.link
 paribusansliaraba.com
 parinbugarantiakbankananinami.xyz
 parlak.digital
@@ -7668,7 +7662,6 @@ pazarama.guvenlianindaodeme.com
 pazarama.ikinciel-alisverisler.com
 pazarama.ikinciel-sat.com
 pazarama.ikinciel-sepet.com
-pazarama.ile-siparisleriniz.com.tr
 pazarama.ilekargotakibim.com
 pazarama.islemkanali.com
 pazarama.kargohizi.com
@@ -9279,8 +9272,6 @@ teb-com-tr.internet-subesi.site
 teb-com-tr.mobil-bankacilik.site
 teb-com.internet-subesi.site
 teb-emek-pro.my-homeip.de
-teb-emekli.internet-subesi.site
-teb-emeklilik-promosyon-mobil.myonlineportal.de
 teb-firsatlar.com
 teb-internet.mobil-bankacilik.site
 teb-mobil.mobil-bankacilik.site
@@ -10333,8 +10324,6 @@ www-altb-cpt-ayricalik.myonlineportal.ch
 www-amoutb-spent-cepte.myonlineportal.ch
 www-andytb-ceptedir-ayrclk.myonlineportal.ch
 www-art-cpte-ekonomi.myonlineportal.ch
-www-as-cepteyiz-ontb.myonlineportal.ch
-www-as-cptb-on.myonlineportal.ch
 www-asist-web-cptet.myonlineportal.ch
 www-asize-tbde-cpte.myonlineportal.ch
 www-asritb-cepte-ayrica.myonlineportal.ch
@@ -10344,7 +10333,6 @@ www-atbde-ayricalik-dunyasi.myonlineportal.ch
 www-atime-zonetb-cepte.myonlineportal.ch
 www-aurtb-webtan-cptayrica.myonlineportal.ch
 www-available-cepttb-weptan.myonlineportal.ch
-www-ayri-calik-tb-on.myonlineportal.ch
 www-ayricalikcepte-tb.myonlineportal.ch
 www-ayricaliktb-dispatch-weptb.myonlineportal.ch
 www-bdgettb-exceps-ayrica.myonlineportal.ch
@@ -10523,7 +10511,6 @@ xll8sdhqewwhse.eth64.de
 xlopz.cn
 xn--asfo322km-xpb.shop
 xn--bsvrurmalyeonlineekap-sgdm.site
-xn--dhsssrascrod-d5b.shop
 xn--hsvlbjkedvshjoklejisasvlnkdlo-tqfl.xyz
 xn--inatboxapksonsrm-wzbb.com.tr
 xn--inatboxykle-0hb.com.tr
