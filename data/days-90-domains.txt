@@ -207,7 +207,6 @@
 101-extra-sadece-bugune-ozel-indirim-sepeti-tr.shops-bilgi.online
 101-extra-sadece-bugune-ozel-indirim-shop-sepet-indirimi-tr.buy-tr.online
 101-extra-sadece-bugune-ozel-indirimli-sepet-shop-tr.onlinecep-tr.online
-101-extra-sadece-bugune-ozel-mobil-alisveris-cep-tr.cepteal-tr.online
 101-extra-sadece-bugune-ozel-mobil-alisveris-indirimleri-shops.shops-trendtr.online
 101-extra-sadece-bugune-ozel-mobil-alisveris-indirimleri-tr.extra-cepte-blog.online
 101-extra-sadece-bugune-ozel-mobil-alisveris-indirimleri-tr.marketsepeti.online
@@ -1165,6 +1164,7 @@
 7456565892854851453.duckdns.org
 74589snfrprmsyn.info
 746846513.sbs
+7521485248525.duckdns.org
 75489snfrsltar.info
 75489snfrsltar.pro
 757524525125225255.duckdns.org
@@ -1737,6 +1737,7 @@ ailingk.xyz
 aimemtools.cfd
 airbnbhk.top
 airbnbvip.top
+airlinesandsolutionsservices.com
 airworldturizm.com
 ais-garantibbva-immobilienscou.ph
 ais-turkishairlines.com.ph
@@ -1803,6 +1804,7 @@ aktarsana.space
 aktfburd.shop
 aktfburda.sbs
 aktflercdnbers.giize.com
+aktifbanklogin.ph
 aktuel-bim-bim.duckdns.org
 aktuel-gunun-firsatlari-bim.duckdns.org
 aktuel-gunun-firsatlari-bim.webredirect.org
@@ -3645,8 +3647,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -3875,6 +3877,7 @@ cop31saglikbakanligi.com
 copiot.com
 copperlane.gifts
 copytrade.lat
+coralpathn.com
 cordela-sigorta.pages.dev
 corecloudfileshare.xyz
 corehost.ddns.net
@@ -4762,6 +4765,7 @@ emekliyeozelpromosyon218922.myonlineportal.de
 emekliyeozelpromosyon21895.myonlineportal.de
 emekliyeozelpromosyon2189551.myonlineportal.de
 emekrentacar.net
+emezepefoga.company
 emiondafe.giize.com
 emlakatasehirrrssl.duckdns.org
 emlakjetmuhasebe.org
@@ -7956,7 +7960,6 @@ kaihndesign.com
 kaiotosereals.sbs
 kaita1reklamhizmetleri.sbs
 kaita2elleme3434.sbs
-kaitaelleme3434.sbs
 kaitaellemeentermenter.sbs
 kaitageldimeta.sbs
 kaitailemetalardedeler.sbs
@@ -9239,7 +9242,6 @@ metaflownet.com
 metahgshesa.duckdns.org
 metakaitaamin.duckdns.org
 metakaitaoffline.sbs
-metakaitareklamofflinebee.sbs
 metalaroralarburalar.sbs
 metamanus.im
 metaoflinereklam34.sbs
@@ -9769,7 +9771,6 @@ n8nbot.sytes.net
 n8s1cmw6y649iba.icu
 n927ilgwqgtbjvn.icu
 n9z3k.com
-naazlisubesindyzz.duckdns.org
 nabsbahala-ladnwnaha-dhgdf.sbs
 nadafilo.com
 nadirgold.co
@@ -10579,7 +10580,6 @@ oyakmenkulyatirim.com
 oyakmobil.com
 oyakmobilyatirim.com
 oyakportfoytrader.com
-oyaktraderplus.com
 oyakyatirimdegerler.com
 oyakyatirimmenkul.com
 oyakyatirimmobil.com
@@ -10767,7 +10767,6 @@ pazarama.odemeguvende.com
 pazarama.onayda-sepet-7183.com
 pazarama.onayda-sepet-7185.com
 pazarama.onayda-sepet-7186.com
-pazarama.online-siparisler-burda.com
 pazarama.onlineservisler.com
 pazarama.param-guvende.org
 pazarama.sepet-odemeler-2211.com
@@ -12263,7 +12262,6 @@ siparis-kapinda.com
 siparis-onay-7268.com
 siparis-onayi.online
 siparis-onayi.shop
-siparis-onayim.online
 siparis-onayla.online
 siparis-teslimat.com
 siparis-tr.online
@@ -13708,7 +13706,6 @@ turkiyes.xyz
 turkiyeyatirim.xyz
 turknewsfeed.online
 turknow.online
-turkpatent-gov-tr.com
 turkpatentkurumsal.com
 turkpetentodenne.com
 turkspace.online
@@ -13722,7 +13719,6 @@ turvearacbakim.site
 tutm9tq5dicm7f1.icu
 tutyrncjcn.shop
 tuuwttukr.govt.hu
-tuv-arac-muayene-randevu.blogspot.com
 tuv-trkhizmetiniz.duckdns.org
 tuvaracmuaynelerimizinyeri.com.ph
 tuvaslaturtuv.com
@@ -14593,6 +14589,7 @@ www-cpte-tb-on.myonlineportal.ch
 www-cpttb-customer-web.myonlineportal.ch
 www-ctbde-cepte-default.myonlineportal.ch
 www-customtb-extend-ayrica.myonlineportal.ch
+www-dailytb-cept-wepty.myonlineportal.ch
 www-daimitb-cevirweb-ayrica.myonlineportal.ch
 www-debycpte-tb-weptan.myonlineportal.ch
 www-denizbank-at.translate.goog
