@@ -434,6 +434,7 @@
 256012686228.cloud
 25825122.xyz
 2612611.xyz
+26126981262298.cloud
 2660127752123.cloud
 26610654511269.cloud
 2776449155152618.cloud
@@ -2085,7 +2086,6 @@ bireysel-basvurum.com
 bireysel-cebte.my-homeip.de
 bireysel-cepte.my-homeip.de
 bireysel-giris-cepteb.my-homeip.de
-bireysel-indirim.online
 bireysel.top
 bireyselcep-mobilde.online
 bireyselekranlarformlar.duckdns.org
@@ -2506,7 +2506,6 @@ cepoffices.co
 cepoffices.com
 ceps-tr.lol
 cepsatis-tr.online
-cepsel-viptr.online
 cepsvar.online
 ceptb.my-homeip.de
 cepte-eylul.org.tr
@@ -2812,7 +2811,6 @@ cx99wjb.com
 cxt20f.info
 cyberquantix.cyou
 cyrstalkurumsal.com
-cz653.site
 czpathos.com
 czpathos.org
 d.knskjb.info
@@ -3334,7 +3332,6 @@ elvoranix.online
 elwqelwqele.duckdns.org
 elysiastellar.online
 email-mfa.org
-emails-tr.com
 emaliasliye.com
 emalidosya.com
 emalievrak.com
@@ -5254,7 +5251,6 @@ inciravm.com
 indirim-cepte.blog
 indirim-sepeti-tr.hizligiris-tr.online
 indirim.ninja
-indirimde-biz-tr.online
 indirimfirsatlariturkiye.pages.dev
 indirimindirimyz.duckdns.org
 indirimkuponu.online
@@ -8264,7 +8260,6 @@ rujhr1rzu84nny91cs.info
 rulink.cloud
 rurjfvn.rs
 rushscaturkiye.com
-russ12222.site
 rusvocorps.ru
 rusvokcorp.ru
 rusvokcorps.cc
@@ -8738,7 +8733,6 @@ shopinger-tr.online
 shoppingmall.la
 shoppingmall.one
 shops-bilgilendirme.online
-shops-trendtr.online
 shopsal.online
 shoptk-pk.com
 shoptk-pk.one
@@ -10057,7 +10051,6 @@ v7d8r.com
 v7m2x.com
 v8.jgxtbk.info
 v94fa.com
-v99999.site
 va.jrnjfr.info
 vadavada1881.duckdns.org
 vadelenor.net
@@ -10148,7 +10141,6 @@ verinbitberrak.pro
 veriz0631.site
 verryadsfree.lat
 verzenta.com
-ves080704.site
 vestel-ai.net
 vestelbayileri.com
 veterete-sedertete.lol
@@ -10174,7 +10166,6 @@ vihylece.online
 vilialobos.lol
 vionakurumsalfilo.com
 vip-etkinlik.online
-vipde-indirim.online
 viraltruewealth.com
 viremo.cyou
 virotexi.com
@@ -10902,7 +10893,6 @@ yzsp3x.info
 z1raatb4nkasi.duckdns.org
 z2k7m.com
 z2t4q8.com
-z34777.site
 z34usot06usuus7.icu
 z3z07444.site
 z4t8n2v6q1.lol
