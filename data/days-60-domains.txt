@@ -4175,7 +4175,6 @@ garanti-nakit-hizmeti.click
 garanti-nakit-hizmeti.cloud
 garanti-nakit-sistemi.cloud
 garanti-odeme-portali.cloud
-garanti-odeme-sistemi.cloud
 garanti-para-merkezi.cloud
 garanti-sermaye-hizmeti.cloud
 garanti-sermaye-merkezi.cloud
@@ -9081,7 +9080,6 @@ sorgupanelgiris.com
 sorgupanelhizmetii.click
 sorgupaneli.co
 sorgupaneli.my
-sorgupaneli1.click
 sorgupaneli2026.click
 sorgupaneli2026.club
 sorgupaneli2026.net
@@ -9672,7 +9670,6 @@ toggkampanya.com
 toggkredibasvurum.netlify.app
 toggmobilite.autos
 toggmobilite.com
-toggprodcdn.blob.core.windows.net
 toggreserve.com
 toggresmitr.com
 toggrezerv.com
@@ -10072,7 +10069,6 @@ ubuntulivepatch.com
 ucocasi.site
 ucomawuhido.space
 ucp1revhkr3wc36.icu
-ucretsiz-umre-firsatlarimiz.sbs
 ucuz-urunler-burada.biz.tr
 ucuz-urunler-burada.com
 ucuz-urunler-burada.info

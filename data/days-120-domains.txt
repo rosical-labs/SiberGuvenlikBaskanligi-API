@@ -17780,7 +17780,6 @@ toggkredibasvurum.netlify.app
 toggkredim.net
 toggmobilite.autos
 toggmobilite.com
-toggprodcdn.blob.core.windows.net
 toggreserve.com
 toggresmitr.com
 toggrezerv.com
