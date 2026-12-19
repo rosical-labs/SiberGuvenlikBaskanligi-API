@@ -2055,6 +2055,7 @@ bilgenta.online
 bilgilendir-sepet.online
 bilgilendir.sbs
 bilgilendirmebasvurus12343123.com
+bilgilendirmebasvurus12352334.sbs
 bilgilendirmebasvurus3124234.sbs
 bilgilendirmebasvurus323423.com
 bilgilendirmelerimiz.abrdns.com
@@ -2518,7 +2519,6 @@ ceptb.my-homeip.de
 cepte-eylul.biz.tr
 cepte-eylul.org.tr
 cepte-eylul.web.tr
-cepte-inter.my-homeip.de
 cepte-internet-sube.my-homeip.de
 cepte-lndirim-firsati.com
 cepte-lndirim-flrsatlari.duckdns.org
@@ -8566,7 +8566,6 @@ saveai.vip
 sayfa.teb.com.se
 sayinlaroil-tr.com
 sayinlaroil.com
-sazan.city
 sb-it-support.com
 sbm-police.com
 sbshsdgshsbwws8.click
@@ -9272,6 +9271,7 @@ tarmkoopmarkgcvc.blogdns.com
 tarmkoopmarkhcc.duckdns.org
 tarmkoopmarkktcvc.blogdns.com
 tarmkoopmarkonlnodeme.blogdns.com
+tarmkoopmarksghonlne.blogdns.com
 tarmkoopmarksonl.blogdns.com
 tarmkoopmarksonline.blogdns.com
 tarmkoopmarksonlinea.cechire.com
@@ -10004,7 +10004,6 @@ ufunpaly.com
 ug.tty8kj.info
 ugg-turkiye.com
 ugyruzic.online
-uhugudere-redeteye.lol
 ui.ilz3zt.info
 uj.uml1yy.info
 ukrineis.great-site.net
@@ -10620,6 +10619,7 @@ www-page-cpte-ayrica.myonlineportal.ch
 www-parttb-cepte-ayrica.myonlineportal.ch
 www-partytb-web-live.myonlineportal.ch
 www-paylasimweb-cpttb-veptn.myonlineportal.ch
+www-pblcvb-vepcept-ayrca2.myonlineportal.ch
 www-pertb-page-cepte.myonlineportal.ch
 www-pmtb-cepte-door.myonlineportal.ch
 www-pointb-cpttb-gorunum.myonlineportal.ch

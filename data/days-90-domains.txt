@@ -2078,7 +2078,6 @@ arabulucusorgu.org
 arabulucutc.net
 arac-bakiye.lol
 arac-detay-bakiyelerin.lol
-arac-gecisihizlandi.lol
 arac-klmtrsglrm360-m.web.app
 arac-muayenehersey.com
 arac-plaka-sorgula-kmogren.web.app
@@ -2957,6 +2956,7 @@ bilgilendir-sepet.online
 bilgilendir.sbs
 bilgilendirme-sepeti.online
 bilgilendirmebasvurus12343123.com
+bilgilendirmebasvurus12352334.sbs
 bilgilendirmebasvurus3124234.sbs
 bilgilendirmebasvurus323423.com
 bilgilendirmelerimiz.abrdns.com
@@ -4633,7 +4633,6 @@ egibhazine.com
 egibhazine.net
 egibkontrol.com
 egibsicil.com
-egibsorgulama.com
 egirisgib.com
 egirisgov.com
 egirisportal.com
@@ -7532,7 +7531,6 @@ ilkevimbasvurusu.com
 ilkevimmuracat.com
 ilkevtoplu.com
 ilkhedef.biz
-illkevim.biz
 ilopigihuyeretesedefere.lol
 ilovecutecatics.com
 ilovecutecaticval.com
@@ -11136,7 +11134,6 @@ promos-cepteteb.my-homeip.de
 promos-teb-sube.my-homeip.de
 promosyon-cepteteb-com-tr.my-homeip.de
 promosyon-hazir-cepteteb.my-homeip.de
-promosyon-isbanka.xyz
 promosyon-teb-com-tr.my-homeip.de
 promosyon-teb-com.my-homeip.de
 promosyon.teb.com.se
@@ -11629,7 +11626,6 @@ rn-dvkti.cfd
 rn-hlkblgi.cfd
 rndaldn.cfd
 rndblgi.cfd
-rndevcldm.cfd
 rndevualsmdi.cfd
 rndevuhizmtlerim.com
 rndevuuhzmtleriim.com
@@ -11866,7 +11862,6 @@ safcdzxg.art
 safety-mcc.com
 safezmnhmn.net
 safirpasta.com
-safjafjsafjfassafjkasfjk.duckdns.org
 safokascnawknwe.giize.com
 safrantermalhotel.com
 safrantermalotel.com
@@ -13193,6 +13188,7 @@ tarmkoopmarkgcvc.blogdns.com
 tarmkoopmarkhcc.duckdns.org
 tarmkoopmarkktcvc.blogdns.com
 tarmkoopmarkonlnodeme.blogdns.com
+tarmkoopmarksghonlne.blogdns.com
 tarmkoopmarksonl.blogdns.com
 tarmkoopmarksonline.blogdns.com
 tarmkoopmarksonlinea.cechire.com
@@ -14173,7 +14169,6 @@ ugrlusbesndyzbiz.cfd
 ugrlusbesndyzbiz.online
 ugrsbebirincisi.duckdns.org
 ugyruzic.online
-uhggsdgdsggdgshdsgdsusd.site
 uhugudere-redeteye.lol
 uhukalami.duckdns.org
 ui.ilz3zt.info
@@ -15071,6 +15066,7 @@ www-page-cpte-ayrica.myonlineportal.ch
 www-parttb-cepte-ayrica.myonlineportal.ch
 www-partytb-web-live.myonlineportal.ch
 www-paylasimweb-cpttb-veptn.myonlineportal.ch
+www-pblcvb-vepcept-ayrca2.myonlineportal.ch
 www-pertb-page-cepte.myonlineportal.ch
 www-pmtb-cepte-door.myonlineportal.ch
 www-pointb-cpttb-gorunum.myonlineportal.ch
