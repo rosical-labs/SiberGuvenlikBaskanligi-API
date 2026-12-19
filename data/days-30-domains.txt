@@ -2482,7 +2482,6 @@ giris.e-subemiz.com
 giris.hesap-bilgilendirme.workers.dev
 giris.internet-sube.com
 giris.mobil-teb.com
-giris.mobil-ziraat.org
 girisdy.com
 girisreferans.pro
 girisyap.teb.com.se
@@ -2634,6 +2633,7 @@ habersayfalari176234234.sbs
 habersayfalari234754.sbs
 habynujolo.company
 hadibirazzsngrlmnnrr.cam
+hadibirazzsngrlmnnrr.rest
 haduhubotad.world
 haftanin-flrsati-kapinda.com
 haftaninyildilariburda.duckdns.org
@@ -5477,6 +5477,7 @@ trendy-tr.online
 trendy0l.my
 trendyhotelsresort.com
 trendyol-khaki-one.vercel.app
+trendyol-two-arts-kadin-925-ayar-gumus-kugu-kolye-p-107335.pages.dev
 trendyol.e-hizmetler-35.sbs
 trendyol.guvenli-siparis-onay-20.sbs
 trendyol.guvenli-siparis-onay-25.sbs
