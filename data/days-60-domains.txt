@@ -155,7 +155,6 @@
 101-mobil-extra-sadece-bugune-ozel-online-alisveris-sepeti.links1333.site
 101-mobil-extra-sadece-bugune-ozel-sepet-indirimi-tr.indirimsepeticep.online
 101-mobil-extra-sadece-bugune-ozel-shop-alisveris-cepte-indirim.extremcep.site
-101-mobil-extra-sadece-online-ozel-indirimler-tr.shopspay.online
 101-mobil-online-alisveris-tr.mobil-alisveris.online
 101-mobil-online-alisverisi-extra.cebinde-giris.online
 101-mobil-online-cepinde-alisveris-tr.cebindesepet.online
@@ -1131,6 +1130,7 @@ ak19249124.duckdns.org
 ak890909244.duckdns.org
 akakakakak.duckdns.org
 akalnklana.com
+akbalikticaret.com
 akbank-aivisibility.lovable.app
 akbank-bireyselli.ph
 akbank-odeme.online
@@ -2354,7 +2354,6 @@ bvjrebvad.giize.com
 bvvbfgvb.click
 bvxv68yu.free.tryportwarp.cc
 bx3i7e.info
-byedubaicenter.duckdns.org
 byfedogano.space
 bykelusovok.world
 bylmex.com
@@ -9365,7 +9364,6 @@ tebbise.duckdns.org
 tebbreee.duckdns.org
 tebdeemeklipromosyonlari.my-homeip.de
 tebdeemeklipromosyonlari111.my-homeip.de
-tebden-basvuru.mobil-bankacilik.site
 tebdepromosyonlarikampanya1.my-homeip.de
 tebdeyonetimbendeee.my-homeip.de
 tebelandos.cfd
