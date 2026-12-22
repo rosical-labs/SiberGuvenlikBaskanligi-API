@@ -662,7 +662,6 @@
 250399.fornex.cloud
 2512512.xyz
 2541639kmpnyaabasvrrrsnfrstlar.online
-2541639kmpnyaabasvrrrsnfrstlar.pro
 256012686228.cloud
 256659166120572.cloud
 257812.xyz
@@ -770,7 +769,6 @@
 36186619578.cloud
 365214789prmsynnbsvrrkmpnyyyy.online
 365214789prmsynnbsvrrkmpnyyyy.pro
-36546846453.sbs
 369852147prssvbsvrrkmphnyaa.info
 369852147prssvbsvrrkmphnyaa.pro
 37wa8.com
@@ -946,6 +944,7 @@
 55110766129567.cloud
 5512344445556667.sbs
 5555553535.sbs
+5565676.sbs
 55676353546.sbs
 55888828282.click
 5621905756129.cloud
@@ -3199,7 +3198,6 @@ bravylo.com
 brcnsfdasbdgx.art
 brcnsfdasdg.art
 brdaerns.cyou
-brdanbrdansnkzzz.duckdns.org
 brdanbrnsanagctms.sbs
 brdanrvdalsnsmdi182.lol
 brdnrvalcnsnrabn.lol
@@ -3567,7 +3565,6 @@ ceps-tr.lol
 cepsatis-tr.online
 cepsel-viptr.online
 cepshop24.online
-cepsube.netlify.app
 cepsvar.online
 ceptb.my-homeip.de
 cepte-bilgisel.online
@@ -4207,12 +4204,14 @@ diijiitalbbvva5235123.top
 diji-cepteteb.my-homeip.de
 dijiitaalbbvva4124.top
 dijiitaalbbvvaa325125.top
+dijiitaalbbvvaa456.top
 dijiitaalbbvvaa45613.top
 dijiitaalbbvvaa4658.top
 dijiitaallbbvaa24562.top
 dijiitaallbbvaa791102.top
 dijiitalbbvaa85432.top
 dijiitalbbvvaa23514.top
+dijiitalkanal4563231.sbs
 dijiitallbbvvaa2351235.top
 dijiitallgiris43241.sbs
 dijital-aldinaldin-kampanya.sbs
@@ -4425,6 +4424,7 @@ dufraven.digital
 dukturyokmudukturrr.www1.biz
 dunpeltry.com
 dunsfilesgun.giize.com
+dunyakatilim.tuvimer.com
 dunyakatilimsigorta.net
 dunyamportfoy.com
 dunyaportfoy.com
@@ -5668,6 +5668,7 @@ fluxlent.online
 fluxpow.com
 fluxstormhub.com
 fly.ufunpaly.com
+flyer-grades-slight-policies.trycloudflare.com
 flyfun.cc
 flygtrmcs.com
 fmfis-sharepoint-fallsmetal.cncsinks.com
@@ -8327,6 +8328,7 @@ katlg1001helbi.duckdns.org
 kayit-akbank.ph
 kayit-formu.com
 kayit-oi.live
+kayitdyb.com
 kayitlikullanim.abrdns.com
 kazancsal.org
 kazanfrsat.pro
@@ -10481,7 +10483,6 @@ nvidia.feedback-study.com
 nvirandevuekrakodeme.online
 nvirandevumvar.online
 nvirandevuncep.com
-nvirandevutr.xyz
 nvlrtndvushhzm.web.app
 nvnsmjakes.shop
 nvrsndebsvr.click
@@ -10794,7 +10795,6 @@ otokocavistr.com
 otokocavs.org
 otokockirolama.com
 otokocmerkez.com
-otokocrentcars.net
 otokofilo.com
 otokofilomkurumsal.com
 otolastik34.com.tr
@@ -11371,7 +11371,6 @@ ptttavmhgsyukle.com
 ptttavmkmhgsorgula.com
 ptttavmsorgulasana.com
 ptttawmsorgulasana.com
-pttttavmhgs.com
 pttvm.com
 pttwamwmsorglama.com
 pttyukleme.vercel.app
@@ -11554,7 +11553,6 @@ randevucunuz.com
 randevuhzmtlebrusds.store
 randevumtuvturkorg.duckdns.org
 randevuntuvturkorg.duckdns.org
-randevunuzburda.com
 randevurehberi-2026.help
 randevutkgm.bio.link
 randevutuvturkorg.duckdns.org
@@ -12311,7 +12309,6 @@ sdafewaegdvsa23rdsfa.cfd
 sdfadsff1231sfdsaf.cfd
 sdfadsff1241sfdsaf.cfd
 sdfadsff1261sfdsaf.cfd
-sdfdsafasdasd.duckdns.org
 sdfgadsfasidonfiuoasdhnifu.store
 sdfsdfgdgf.duckdns.org
 sdfsfgdfgdsfgds.webredirect.org
@@ -12813,7 +12810,6 @@ sonfrstlar.75489snfrsltar.info
 sonfrstlarkmpbya421.info
 sonfrstlarkmpny418.online
 sonfrstlarkmpyabsvr12532.online
-sonfrstlarrrkmpnyaa96587412.online
 sonfsrtlarkmpny381.info
 sonfsrtlarkmpny381.pro
 songunlerdeyiz.cfd
@@ -13295,6 +13291,7 @@ tarmkoopmsd.blogspot.com
 tarmkoopmslggc.blogspot.com
 tarmkooponlnvcn.blogdns.com
 tarmkooponlnvcntr.blogdns.com
+tarmkooponlnvcntrcanik.blogdns.com
 tarmkoopsd-markt.blogdns.com
 tarmkoopsfhd.blogdns.com
 tarmkoopsfmarksonln.blogdns.com
@@ -14786,7 +14783,6 @@ web3sahne.online
 webapp.webstatici-whatsapp.com
 webcast-lou-operating-fellowship.trycloudflare.com
 webdevurl-cc389-default-rtdb.firebaseio.com
-webdijital-internetsube.sbs
 webdisk.101-de-indirimler-bugune-ozel-firsatlar.duckdns.org
 webdisk.101-mobil-bugune-ozel-indirimler-tr-cep.duckdns.org
 webgrntikrdiislemler.info
