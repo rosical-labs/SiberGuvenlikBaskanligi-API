@@ -1844,6 +1844,7 @@ aceaonporsa.gleeze.com
 acelepay.cfd
 acfpdorg.securemailencryptit.com
 acik-deniz-online.my-homeip.de
+acikaktifekran.abrdns.com
 acikdeniz-denizbankasi.com.ph
 acikdenizkayitbilgi.vercel.app
 acikdenlzmobilmenu.vercel.app
@@ -3111,7 +3112,6 @@ avisrentacarturkiye.com
 avisresmionlinesozlesme.ltd
 avisrezervasyonbirimi.com
 avisskiralama.com
-avissozlesmeonline.com
 avistrkurumsal.com
 avisturkiyekirala.com
 avmalisveris.com
@@ -4658,8 +4658,8 @@ cezaevinepara.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -6531,7 +6531,6 @@ eylul-burada.info.tr
 eylul-burada.net.tr
 eylul-burada.org.tr
 eylul-izeltassepet.dnsup.net
-eylulayindayizbiz.duckdns.org
 eylulaylburda.com
 eylulbasiaazkaldi.duckdns.org
 eylulbasindaonlineyiz.duckdns.org
@@ -7637,7 +7636,6 @@ gecerlisartlar.abrdns.com
 geceyildizlarirafta.duckdns.org
 gecis-bayi.cfd
 gecis-hizli.lol
-gecisbakiyesistemi.web.app
 gecisetiketbakiyesi.web.app
 gecisetktleyklebakies.web.app
 gecishzmtleriniz.art
@@ -7969,6 +7967,7 @@ gov.online
 gov.zapto.org
 gov12366.com
 govcia.ru
+govee-turkiye.com
 govegm.my.id
 gover.top
 govfbi.ru
@@ -8791,7 +8790,6 @@ hgsfsbakiyyukle.art
 hgsgecisbakyniz.web.app
 hgshahgfakf-sada.shop
 hgshukukbirimi.ph
-hgskgmyolgecisbrcodyn.com
 hgsodeme.vercel.app
 hgsodndismdi.cfd
 hgssfbakiyyukle.art
@@ -13125,6 +13123,7 @@ neswnsssn.click
 net-plyron.cyou
 net-vynera.website
 netbakis.digital
+netcraft.gifts
 netdocusign.kecifang.net
 netfacebookloginassistantphsssssssss.com.ph
 netflix-col.vercel.app
@@ -15974,7 +15973,6 @@ sansburada-hediye.online
 sansburada.online
 sansburadahediye.online
 sanshediye.online
-sanshemenburada.online
 sansli--hediye-burada.online
 sansli--hediyeburada.online
 sansli--sponsorluk.online
@@ -16631,7 +16629,6 @@ sokaklarinhepsiadi.duckdns.org
 sokcepte-kampxny.com
 sokfirsatderken.duckdns.org
 sokflrsatlar.com
-sokflrsatlarburada.com
 sokmafetil.com
 sokmakltil.xyz
 sokmakrtklin.xyz
@@ -17469,6 +17466,7 @@ tcadlimahkeme.org
 tcadliye.org
 tcbddk.com
 tcbmtrcumhurbaskanligiuygulama7.com.ph
+tcbsvr.com
 tcbtk.com
 tcbtk.org
 tcdogrula.com
@@ -17968,7 +17966,6 @@ tpao-ai.com
 tpao-tr.com
 tpao-tr.pro
 tpaoai.com
-tpaoyatirimprogrami.pro
 tpbvgmhs.sbs
 tpe123d33e.com
 tpk-rndv-tkgg.online
@@ -20036,6 +20033,7 @@ yilbasi.hizmetleri.basvuru.hhasfkfkd53.click
 yilbasi.hizmetleri.basvuru.jjhsdofkfkd51.click
 yilbasi.hizmetleri.basvuru.ofodofkfkd.click
 yilbasikampnyasi.bsvrprmsyn4353.online
+yilbasikuruyemiscisi.com
 yilbasinaozelkmpya.9821bsvrkmpnya.online
 yilbasiozelfirsatlar.biz.tr
 yilbasiozelfirsatlar.com.tr
@@ -20150,7 +20148,6 @@ youngel.biz
 your-house.myonlineportal.ch
 your-nextstep.online
 yourluckycard.ru
-youthside.co
 youtube-copyright.help
 youtubecard.com
 youtubechannelcopyright.help

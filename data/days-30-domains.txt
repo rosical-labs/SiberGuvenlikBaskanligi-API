@@ -67,7 +67,6 @@
 1010101011101011011.webredirect.org
 1010140ileheemen.webredirect.org
 10102929393.duckdns.org
-101fiifirsat.duckdns.org
 101flrsatdiyari.com
 101homenst.duckdns.org
 101olayindirimleriyle.duckdns.org
@@ -658,6 +657,7 @@ account-customer-serviceid9126809.com
 accounts-customersseriid17060285.com
 aceacf2.giize.com
 aceaonporsa.gleeze.com
+acikaktifekran.abrdns.com
 acikdenizkayitbilgi.vercel.app
 acikdenlzmobilmenu.vercel.app
 acikekran.abrdns.com
@@ -1536,7 +1536,6 @@ cepte-eylul.web.tr
 cepte-internet-sube.my-homeip.de
 cepte-lndirim-firsati.com
 cepte-lndirim-flrsatlari.duckdns.org
-cepte-teb-mobil-giris.interinterlink.com
 cepte.e-subemiz.com
 ceptebi.my-homeip.de
 ceptesoklndirimleri.com
@@ -2503,7 +2502,6 @@ garentafilorental.com
 garentafilorental.net
 garentagroupcar.com
 garentam.com
-garentam.org
 garentaotorental.net
 garydarov.world
 gate.de.com
@@ -2591,6 +2589,7 @@ gosilimanyj.pro
 gouling.eu.org
 gov-tr-toplu-konut-idaresi-baskanligi-toki.workers.dev
 govcia.ru
+govee-turkiye.com
 gover.top
 govfbi.ru
 govs-services-in-default-rtdb.firebaseio.com
@@ -4128,6 +4127,7 @@ nescr.online
 nesrincicek.com
 net-vynera.website
 netbakis.digital
+netcraft.gifts
 netfacebookloginassistantphsssssssss.com.ph
 netflix-col.vercel.app
 netflix-orcin-xi.vercel.app
@@ -4566,7 +4566,6 @@ pressvix.info
 prestijfilo.com
 primechecker.store
 primefilonavs.com
-primegoarackiralama.com
 primepanel.shop
 primerecarrent.com
 primesyncify.com
@@ -4614,7 +4613,6 @@ pttavm-hemenogrenin.web.app
 pttavm.e-guvenli-satinal.com
 pttavm.hemensiparisver.com
 pttavm.hizlicasiparis-ver.com
-pttavm.hizliguvenli.online
 pttavm.ilan-detay107.com
 pttavm.ile-sepet-islemleri.net.tr
 pttavm.kargomhizlikapimda.com
@@ -5219,7 +5217,6 @@ sonnerecekkmpnya92142.online
 sonnfrstlarkmpnya215.pro
 sonnkmpnyabsvrs439.online
 sonnsanslarkmpn.prmsynnkmpny143.online
-sonsansn41.online
 sonyilfileskc.giize.com
 sorgu-panel.help
 sorgu.help
@@ -5459,6 +5456,7 @@ tcadaletbirim.org
 tcadaletkurum.org
 tcadlimahkeme.org
 tcbmtrcumhurbaskanligiuygulama7.com.ph
+tcbsvr.com
 tcdosyasorgu.net
 tchazinedava.com
 tckurumadalet.org
@@ -6374,6 +6372,7 @@ ygo2f0xzm2qmun3.icu
 yhazykahylo.online
 yhydfdcd.com
 yil-promosyonlari-cepteteb.my-homeip.de
+yilbasikuruyemiscisi.com
 yilbasiozelfirsatlar.biz.tr
 yilbasiozelfirsatlar.com.tr
 yilbasiozelfirsatlar.info.tr
@@ -6415,7 +6414,6 @@ yolcum360.com
 yonlendiriliyor1234.blogspot.com
 yonlendiriliyorsunuz-amp.icu
 youlunhongkong.top
-youthside.co
 ypufowytusu.world
 ysukerenagi.company
 ytevuvoz.online
