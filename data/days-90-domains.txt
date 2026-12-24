@@ -314,7 +314,6 @@
 101fiifirsat.duckdns.org
 101firsatlarikacirrma.duckdns.org
 101flrsatdiyari.com
-101flrsatlarlburada1o1.duckdns.org
 101hemenkapinnda.duckdns.org
 101hizlialisverishizmeti.duckdns.org
 101hizlikapinda.com
@@ -1417,7 +1416,6 @@ a101market.netlify.app
 a101marketing.duckdns.org
 a101onlines.com
 a101perekende.duckdns.org
-a101pro.shop
 a101reklam.com
 a101stanleyfirsatlaraktifekimayinda.duckdns.org
 a1024012040.duckdns.org
@@ -2956,6 +2954,7 @@ binance-destek.com
 binance-exchanges.cloud
 binance-exchangess.online
 binance-logins.com
+binance-tarama.vercel.app
 binance-team.com
 binance-turkiye.com
 binancebi.com
@@ -6241,7 +6240,6 @@ google.morelessty.com
 google.natrlyi.com
 google.webinar-cloud.com
 googleadshizmeti.gleeze.com
-googlecomfunkyehh.vercel.app
 googlemeet-join.com
 googlemeet.pro
 googlepixel.abrdns.com
@@ -7246,7 +7244,6 @@ hizmetelerism.cfd
 hizmetimizaktiftaklaci.myshopify.com
 hizmetimizcalisiyor.com
 hizmetinizdeyiz9.sbs
-hizmetler.sinirsiz.bizde.gokdelenmavisi.click
 hizmetler.sizler.icin.meviyelerimizde.click
 hizmetlerden.2121asdasdqwdsad.click
 hizmetonlinems.duckdns.org
@@ -10266,6 +10263,7 @@ netflix-col.vercel.app
 netflix-orcin-xi.vercel.app
 netflixteamaccount1999.com
 netlifyjs.com
+netmotive.pro
 netnokta1o1.org
 netskwtrk.sbs
 netsudy.site
@@ -10451,7 +10449,6 @@ notixraja.com
 notzfz0ip7exl6z.icu
 novaarackiralafilo.com
 novafilokurumsal.net
-novafilom.com
 novafilorental.com
 novakutu.cyou
 novelharbors.com
@@ -10884,6 +10881,7 @@ oz25ssuqdu.inseteadii.pics
 ozakyatirim.net
 ozbakis.gifts
 ozel-firsatlarsizeozel.vercel.app
+ozelekran4.abrdns.com
 ozelekran9.abrdns.com
 ozelsiplerinizkapinizakadar.sbs
 ozguven.online
@@ -13433,7 +13431,6 @@ tcmaliportal.org
 tcmaliyeceza.net
 tcmb-tr.live
 tcpChujwdupepolicji123-40502.portmap.host
-tcrtuk.com
 tcvatandas.org
 td-pool-01.f1push-eino.workers.dev
 td.t95xux.info
@@ -13715,7 +13712,6 @@ todayskie.best
 tofegetuz.info
 tog-t10.com
 tog.re
-togg-arac-finansmani.com
 togg-arac-finansmanlari.com
 togg-arac-kredileri.com
 togg-basvuru-siparis.com
@@ -14510,6 +14506,7 @@ vakfbankfinansalzmleri.biz
 vakfbankfinansalzmleri.info
 vakfbankfinansalzmleri.live
 vakif-erken-onay.duckdns.org
+vakifbanglar.xyz
 vakifbank-co.pages.dev
 vakifbank-tr.net
 vakifbank.cm.tr
@@ -15252,7 +15249,6 @@ www-stafcpte-tb-weptan.myonlineportal.ch
 www-sube-cepteteb.my-homeip.de
 www-suptb-extend-ayrica.myonlineportal.ch
 www-svtb-cpte-webten.myonlineportal.ch
-www-sync-ceptedir.myonlineportal.ch
 www-syncvb-forgettb-vptan1.myonlineportal.ch
 www-sytbw-takeveptan1.myonlineportal.ch
 www-tagweb-cpttb-dispatch.myonlineportal.ch
@@ -15682,7 +15678,6 @@ youflora.xyz
 youfloradsan.xyz
 youlunhongkong.top
 yourluckycard.ru
-youthside.co
 youtube-copyright.help
 youtubecard.com
 youtubechannelcopyright.help
