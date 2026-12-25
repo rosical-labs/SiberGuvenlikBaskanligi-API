@@ -4710,8 +4710,8 @@ cezaevinepara.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-Cezainfaz.org
 cezainfaz.org
+Cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -17941,6 +17941,7 @@ togg.casa
 togg.cc
 togg.lat
 togg.life
+togg.netlify.app
 togg.pro
 togg.top
 togg.wiki
