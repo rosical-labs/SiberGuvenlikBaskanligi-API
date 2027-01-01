@@ -2977,6 +2977,7 @@ bildiriidari.org
 bildirimcepte.com
 bileto.com.tr
 biletsitenizallma.site
+biletsorgulama.web.app
 bilge-shop.online
 bilgenta.online
 bilgi-ilan-tr.online
@@ -4427,7 +4428,6 @@ dijitalmobilgiris-ziraatwebkampanya.sbs
 dijitalonay.online
 dijitalpara.online
 dijitalsepet-online.sbs
-dijitalsiparis-online.sbs
 dijitaltrgib.com
 dijitalvarlik.online
 dijitalweb-ziraatbireysel.sbs
@@ -4435,7 +4435,6 @@ dijitalyasamalani.online
 dijitalyasamnotlari.online
 dikbitcoinsbiot.com
 dilaflowers.com
-dildochecker.site
 dinamikautoyedek.com
 dinamikyatirim-pwj449.app.builtwithrocket.new
 dinginmihver.world
@@ -11520,6 +11519,7 @@ panelabi.xyz
 panelabi1.xyz
 panelabi2.top
 panelciler-1.xyz
+panelciler-2.xyz
 panelciler.xyz
 panelsorgu.online
 panelsorgu1.world
@@ -12705,6 +12705,7 @@ sahibinden-get.mobilservis-67.sbs
 sahibinden-get.mobilservis-92.sbs
 sahibinden-get.mobilservis-93.sbs
 sahibinden-get.mobilservis-94.sbs
+sahibinden-get.mobilservisi-61.sbs
 sahibinden-get.mobilservisler-35.sbs
 sahibinden-get.mobilservisler-76.sbs
 sahibinden-get.mobilservisler-77.sbs
@@ -12742,6 +12743,7 @@ sahibinden-guvenli-odeme.ilan-siparis-servisi.online
 sahibinden-guvenliodeme-sifir-alisveris.lovable.app
 sahibinden-guvenliodeme.ilan-siparis-servisi.online
 sahibinden-guvenliodeme.tr-siparisget.online
+sahibinden-para-guvende.gt.tc
 sahibinden-param-guvende-tr.siparis-onayi.shop
 sahibinden-param-guvende.bilgi-ilan-tr.online
 sahibinden-param-guvende.bilgi-ilan.online
@@ -15050,7 +15052,6 @@ ucuz-urunler-burada.org.tr
 ucuzablietr.click
 ucuzalisveris.my-homeip.de
 ucuzatr.click
-ucuzindirimlliurun.com
 ue41yz.info
 uferiwypok.world
 ufksvvs22.cfd
@@ -15208,6 +15209,7 @@ uyapbdk.com
 uyapborcbilgisi.org
 uyapborcsorgu.org
 uyapcoktumu.com.tr
+uyapdavalarim.xyz
 uyapgov.app
 uyapgovtr.com
 uyaphazine.com

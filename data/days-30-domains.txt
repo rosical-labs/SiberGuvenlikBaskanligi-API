@@ -964,6 +964,7 @@ bihaberci.com
 bihaberci.sbs
 bihtercicek.com
 bildiriidari.org
+biletsorgulama.web.app
 bilgenta.online
 bilgilendirmebasvurus12343123.com
 bilgilendirmebasvurus12352334.sbs
@@ -2192,7 +2193,6 @@ fxfdepa2.top
 fybizupejut.online
 fyjusebage.world
 fyketaperaf.site
-fzskrd.cfd
 g.northlab.cn
 g1ha.lol
 gabimaru.live
@@ -4071,6 +4071,7 @@ panel.goicu.top
 panel.uyapportalvatandas.org
 panelabi-52345.top
 panelciler-1.xyz
+panelciler-2.xyz
 panelciler.xyz
 paparaborsa.com
 parailediploma.com
@@ -4468,6 +4469,7 @@ sahibinden-get.mobilservis-67.sbs
 sahibinden-get.mobilservis-92.sbs
 sahibinden-get.mobilservis-93.sbs
 sahibinden-get.mobilservis-94.sbs
+sahibinden-get.mobilservisi-61.sbs
 sahibinden-get.online-alisveris-onayin89.sbs
 sahibinden-get.online-sepetin-siparis-35.sbs
 sahibinden-get.sepet-onayi-15.sbs
@@ -4481,6 +4483,7 @@ sahibinden-get.servis-islemleri-guvende-41.sbs
 sahibinden-get.siparis-sepeti-guvende-105.sbs
 sahibinden-guvende.info
 sahibinden-guvenliodeme.tr-siparisget.online
+sahibinden-para-guvende.gt.tc
 sahibinden-param-guvende.gt.tc
 sahibinden-param-guvende.ilan-servisi-tr.online
 sahibinden-param-guvende.ilan-servisi.online
@@ -5451,6 +5454,7 @@ uwefji.it.com
 uwycadifun.info
 uyabtapservis.sbs
 uyapcoktumu.com.tr
+uyapdavalarim.xyz
 uyapindirici.org
 uyapportalvatandas.org
 uygunarabakirala.xyz
