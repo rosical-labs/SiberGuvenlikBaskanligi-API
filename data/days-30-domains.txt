@@ -38,17 +38,14 @@
 10facebook-login-facebook-win-extrabigwinverify.ph
 10facebook-password-update-alert-changepassword.ph
 1100110101010101.bounceme.net
-11111000000111111.gotdns.ch
 11111111111111221111111.webredirect.org
 111111125.sbs
-11210101010101101.duckdns.org
 112424256.sbs
 115535235.sbs
 11thparade.net
 121212121212912912.webredirect.org
 12127127127217127.webredirect.org
 121277127127217128.webredirect.org
-12128218821821821821.webredirect.org
 1218818128127177.webredirect.org
 122026.quest
 12213212254122455122455224590.sbs
@@ -198,7 +195,6 @@
 59353prmsykmpnyabsvr.online
 5996615525122719.cloud
 5g5llil.cloud
-5klyvox.cyou
 611a.duckdns.org
 6126666.xyz
 61726172615.servebeer.com
@@ -454,6 +450,7 @@ alirezaehv1.mariehv7.qzz.io
 alisveris-cepte-extra.ne101.site
 alisveris-detay.com
 alisveris-detayi.com
+alisveris-migros.myddns.me
 alisveris-mobil-extra-tr.101geze.site
 alisveris-mobil-extra-tr.mobilalisveristr.top
 alisveris-mobil-online-ozel.101estras.site
@@ -492,6 +489,7 @@ amberfielt.gifts
 amberkelt.my
 amberterrace.gifts
 amoneg.com
+anabayiotoplus.com
 anadolubilgimerkezi.net
 anadoluhabernoktasi.news
 anadoluhayatnotlari.live
@@ -572,7 +570,6 @@ aracmuayenesorgulagovtr.xyz
 aracmuayenetdk.sbs
 aracmuayenetuvturk.ink
 aracrezervasyon.com
-arafandana.4234324322.sbs
 aralik-lndirimleri-buradan.duckdns.org
 aralik-lndirimleriburadannn.duckdns.org
 aralik2027firsatyilbasi.online
@@ -745,7 +742,6 @@ avisotokocresmi.top
 avisotokocrezervasyon.com
 avisotokocturkiye.top
 avisotomobil.com
-avisotomotivfilo.com
 avisrentacartr.com
 avisturkiyekirala.com
 avnrentacar.com
@@ -939,7 +935,6 @@ bilgilendirmeplatformhizmetlerimerkezi.sbs
 bilgimerkezicepte7852.sbs
 bilgiveyasamrehberi.info
 bilyoner.vip
-bim-bim-bim.duckdns.org
 bimaktuel.cfd
 bimcellliaarayuklee.com.ph
 binance-binance.com.ph
@@ -1053,7 +1048,6 @@ bumhugu-lilolkijihi.lol
 bumuhugufe-redeszasa.lol
 buncaeacsdv.duckdns.org
 bunlarsana.abrdns.com
-bupegu.space
 burada-nisan.info.tr
 burada-nisan.tv.tr
 buradabasla.com.tr
@@ -1626,7 +1620,6 @@ emeklilikrehberi.sbs
 emeklilikrehberim.com
 emekliye-ozel-promosyon-2026.myonlineportal.ch
 emekliye-ozel-promosyon-kampanyasi.myonlineportal.ch
-emekliye-ozel-promosyon.myonlineportal.ch
 emekliye-ozel-promosyonlar.myonlineportal.org
 emekliye-ozel-promosyonlar2026.myonlineportal.de
 emelcicekcilik.com
@@ -1704,7 +1697,6 @@ etstur.help
 eu-brevora.cyou
 euro-ruvixa.bond
 euyapsicil.com
-euyapsorgu.com
 evasyuton.gleeze.com
 evatas.ooguy.com
 evcilal.live
@@ -1758,6 +1750,7 @@ facebook-login-facebook-win-webwinearnfast.ph
 facebook-login-facebook-win-webwinearnnew.ph
 facebook-login-facebook-win-webwingift.ph
 facebook-login-fast-facebook-webcash.ph
+facebook-login-fast.org.ph
 facebook-login-info.ph
 facebook-login-locked-verification-login.ph
 facebook-login-page-kappa.vercel.app
@@ -1846,6 +1839,7 @@ facebookloginfinance-rich.ph
 facebookloginfinancehelpline.com.ph
 facebookloginflight.com.ph
 facebookloginideas-secure.com.ph
+facebookloginlambdax.com.ph
 facebookloginonlineuser.com.ph
 facebookloginteam.com.ph
 facebookloginuser-confirm.ph
@@ -1994,6 +1988,7 @@ finportall360.com
 fintexpayments.net
 firebellyforge.lol
 firmwealthgroveai.net
+firsat-migros.myddns.me
 firsatanindaakta2027sende.click
 firsatekrani201no.online
 firsatgunleri.name.tr
@@ -2125,7 +2120,6 @@ garantiden-emekli-promosyonlari.cloud
 garantiden-emekli-promosyonu.cloud
 garantiden-emeklilere-firsatlar-online.cloud
 garantiden-emeklilere-mujde.cloud
-garantiimobiill.duckdns.org
 garentagroupcar.com
 garentaotorental.net
 garntbbva.gnpdsb.xyz
@@ -2141,7 +2135,6 @@ gedikinveoyatirimtr.com
 gehedo.com
 gelalyildizlarda.duckdns.org
 geld-brizks.icu
-gelecekdegerleri.com
 gelistirmemerkezi.abrdns.com
 gelistirmemerkezim.abrdns.com
 gelivra.com
@@ -2175,7 +2168,6 @@ gibgovren.biz.id
 gibgovren.my.id
 gilisu.com
 giris-referans.pro
-giris-teb-cepsube.my-homeip.de
 giris-yatirimfinansmanmenkul.pro
 giris.cepteteb.mobile
 giris.e-subemiz.com
@@ -2247,8 +2239,6 @@ gunceladres-girisi.top
 guncelbilgialani.net
 gunceldenizmenu.vercel.app
 gunceldenizmobileislem.vercel.app
-guncelgiris1.abrdns.com
-guncelgiris2.abrdns.com
 guncelgundemnotlari.news
 guncelhaberportali.news
 guncellememerkezi.cloud-url.net
@@ -2309,7 +2299,6 @@ habercepte87892.top
 haberler125423428.sbs
 haberler1323446342152.sbs
 haberler132562152.sbs
-haberler16575228.sbs
 haberler16677858.sbs
 haberler23675428.sbs
 haberler3273428.sbs
@@ -2327,7 +2316,6 @@ haftalik-urun-katalogu-tr.new.tg
 haftanin-flrsati-kapinda.com
 haftanin-ozel-urunleri.xyz.ci
 haftaninyildilariburda.duckdns.org
-haftaninyildizlari.duckdns.org
 hafysigup.online
 hajshakahajjaja.beauty
 hajshakahajjaja.click
@@ -2387,7 +2375,6 @@ hemenfilo.com.tr
 hemenfilokirala.com.tr
 hemenfilokiralama.com.tr
 hemenkirala.astrafilo.net
-hemenkiralafilo.com
 hemenkiralama.com.tr
 hemenkiralaonline.com
 hemenkiralayolacik.com
@@ -2489,7 +2476,6 @@ hmb.descripten.site
 hmb.huevo.com.ar
 hmb.xn--nckgh0pyb4cb0662e1q7a8zc.com
 hmbodemeformu.com
-hmbrandevu.com
 hmbrandevuformu.com
 hmbvezneformu.com
 hmbveznerandevu.com
@@ -2692,7 +2678,6 @@ jaguar-context-inclusive-montgomery.trycloudflare.com
 jakeve.com
 jamajiwelu.info
 jasminecloud.lol
-jatyhigopas.company
 javascript.skin
 javascriptt.com
 jbnggovh06njlfv.icu
@@ -2767,6 +2752,7 @@ kaquanhao.oss-cn-hongkong.aliyuncs.com
 karaca-2027.online
 karaca-turkiye.com
 karacadefas.homes
+karacaseppete.dns.army
 karakooptkmey.duckdns.org
 karanfil436son.duckdns.org
 kargoilesiparisim.com
@@ -2797,6 +2783,7 @@ kentora.online
 kervcvea.giize.com
 kesicitakimmarket.com
 kesvandrel-tr.com
+ketasola.dns.army
 ketatolaras.dns.army
 ketencicek.com
 keywordstatic.com
@@ -2995,7 +2982,6 @@ kredikolay-basvuru.myonlineportal.de
 kredilstsimdi.online
 kredim-cepteteb.my-homeip.de
 kredimonline-cepteteb.my-homeip.de
-krediradar.org
 krediyleberaber.info
 kremlinpalaceresort.com
 krevgridora.top
@@ -3329,7 +3315,6 @@ masaksorgusu.com
 matrixpanel.store
 maverarent.com
 mavicep.cfd
-mavikiyi.online
 maximmobil.com
 maymar.store
 mconveyturkiye.com
@@ -3896,7 +3881,6 @@ paparaborsa.com
 parailediploma.com
 parallel2026.space
 parfumversacekokarafrodizyak.xyz
-parlak.digital
 parsanak.click
 parsleymedia.com
 pasamotors.com
@@ -4015,6 +3999,7 @@ pt.macosboost.pro
 ptkorperafmrked.endofinternet.net
 ptt.avmguvenliodeme.com
 ptt.gptch.eu.cc
+ptt.gptmb.eu.cc
 ptt.gptoc.eu.cc
 ptt.gunsg.eu.cc
 ptt.mobilservis-34.sbs
@@ -4073,7 +4058,6 @@ qvwkg.shop
 qvzxen.com
 qwwweeeqq.oss-ap-southeast-3.aliyuncs.com
 qwxjol.com
-qxaventhori.cyou
 qzmxui.com
 rabbitmqpro.com
 raccoonproxy.lol
@@ -4345,6 +4329,7 @@ sanalmarket-migros.ddns.net
 sanalmarket-migros.myddns.me
 sanalvarlik.online
 sanchez.tr
+sanchezz.online
 sanorapo.online
 saokfnasca.giize.com
 saphindenparaamguvnde1998.duckdns.org
@@ -4463,7 +4448,6 @@ simpelpdf.com
 simplns.xyz
 simulapsdk.com
 siparis-detayi.com
-siparis-detaylari.com
 siparis-firsatim.com
 siparis-ikinciel.com
 siparis-islem.com
@@ -4666,6 +4650,7 @@ tarmkoopmarhgh.blogdns.com
 tarmkoopmarhghdaakt.blogdns.com
 tarmkoopmarhghdaaktto.blogdns.com
 tarmkoopmarkdgh.from-ia.com
+tarmkoopmarkeonlcvcv.blogsite.org
 tarmkoopmarketccv.blogdns.com
 tarmkoopmarketcecev.blogdns.com
 tarmkoopmarkgcc.blogdns.com
@@ -4734,6 +4719,7 @@ tarmkopmarksgruyyu.hobby-site.org
 tarmkopmarkskkgruysglylt.endoftheinternet.org
 tarmkopmarksleyleyley.dynalias.org
 tarmkopmarkvcc.blogdns.com
+tarmkopmarskncv.blogspot.com
 tarmkopmsrkdf.is-a-llama.com
 tarmkopmsrrkdfleeykayade.endofinternet.org
 tarmkopmsrrkdflleyey.endofinternet.org
@@ -4778,7 +4764,6 @@ tarmsk.from-oh.com
 tarmsssyday.net
 tarskopmad.from-ca.com
 taruke.com
-tasarix.online
 tasebe.com
 tasore.com
 tasrsadsad.flashhub.net
@@ -4914,10 +4899,10 @@ tmoilkgunu.doomdns.com
 toadsql.com
 todolistk.click
 tog.re
+togg-kampanya.com
 togg-kredi-basvurum.netlify.app
 togg.geostatix.com
 togg.netlify.app
-toggkredibasvurum.netlify.app
 toggsatis.online
 tohotsohtosml.click
 tok0kasimi.icu
@@ -5425,7 +5410,6 @@ wvfkiat.com
 wvxqaz.com
 www-addstb-wptan-ayrica.myonlineportal.ch
 www-aktifweb-cptb-weptan5.myonlineportal.ch
-www-available-cepttb-weptan.myonlineportal.ch
 www-bateryweb-cptb-weptan5.myonlineportal.ch
 www-batteryweb-cptb-vptan1.myonlineportal.ch
 www-bustb-l0ome-cpttb.myonlineportal.ch
