@@ -4526,7 +4526,6 @@ catalog-update-microsoft.serveftp.com
 catalog-update-microsoft.servehttp.com
 catalog-update-unix-systems.servehttp.com
 catalog-update-update-microsoft.serveftp.com
-catalystboostfunding.com
 catalystflood.com
 catatoster.com
 catchingthewindoutdoors.org
@@ -4792,8 +4791,8 @@ cezaevinepara.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -5477,7 +5476,6 @@ difugol.com
 digi-cepteteb.my-homeip.de
 digital-cepteteb.my-homeip.de
 digitalbsvuru.xyz
-digitalcapitalboost.com
 digitaleid.ae
 digitalgov.autos
 digitalgov.boats
@@ -8024,7 +8022,6 @@ giperon.net
 gipulora-menaxosi.lol
 gir-vesile-ifade.casa
 girartiklanet.duckdns.org
-giresunilozelidare.cyou
 giris-cepte-teb.finansbul.online
 giris-islemler.teb.com.se
 giris-mobilde.online
@@ -8295,8 +8292,6 @@ gszf53.cc
 gta6ciktigibi.duckdns.org
 gtaiscoming.rest
 guach.net
-guardiancapitalway.com
-guardiangrowthfunding.com
 gufesu.space
 gufitu.com
 gukycakugapy.pro
@@ -12576,7 +12571,6 @@ mhesers.duckdns.org
 mhhfgdsca.sbs
 mhhhrrrrs.duckdns.org
 mhhsrrekaliye.lol
-mhhsrssbhsa.site
 mhhssaaakaliya.site
 mhhssaaakaliyc.site
 mhhssrraakaliya.lol
@@ -12866,7 +12860,6 @@ migrosossanalmarket.duckdns.org
 miinicoluo.sbs
 milliemlak.online
 milliteknolojiyatirimlari.pro
-mimecast-microsoft-teams-meeting.com
 mimi.saghirmohamed19.workers.dev
 minatalents.xyz
 mindelora.gifts
@@ -14600,10 +14593,8 @@ pazarama.siparis-firsatim.com
 pazarama.siparis-islem.com
 pazarama.siparis-kapinda.com
 pazarama.siparishizi.com
-pazarama.siparisimhizli.com
 pazarama.size-ozel-sepetiniz.com.tr
 pazarama.sizin-sepetleriniz.com.tr
-pazarama.urundetayi.com
 pazargeceyildizlari.duckdns.org
 pazarhaftasi.biz.tr
 pazarhaftasi.name.tr
@@ -16056,7 +16047,6 @@ sahibinden-paramguvende.guvenli-alisveris-tr.online
 sahibinden-paramguvende.ilan-detayi-tr.online
 sahibinden-paramguvende.ilan-getonay.online
 sahibinden-paramguvende.ilan-hizmetim.online
-sahibinden-paramguvende.ilan-hizmetin.online
 sahibinden-paramguvende.ilan-siparis-servisi.online
 sahibinden-paramguvende.ilan-siparisim.online
 sahibinden-paramguvende.sbs
@@ -19017,7 +19007,6 @@ urundetay-sepet-15.sbs
 urundetay-sepet-25.sbs
 urundetay-sepet-30.sbs
 urundetay-sepet-35.sbs
-urundetayi.com
 urunguvende.online
 urunlerdekampanyalar.duckdns.org
 urunlerin-online-satisi.com
