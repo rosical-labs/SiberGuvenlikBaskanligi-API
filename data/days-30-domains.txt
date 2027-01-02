@@ -1620,7 +1620,6 @@ emeklilikrehberi.sbs
 emeklilikrehberim.com
 emekliye-ozel-promosyon-2026.myonlineportal.ch
 emekliye-ozel-promosyon-kampanyasi.myonlineportal.ch
-emekliye-ozel-promosyonlar.myonlineportal.org
 emekliye-ozel-promosyonlar2026.myonlineportal.de
 emelcicekcilik.com
 emezepefoga.company
@@ -2267,7 +2266,6 @@ guvenle-ode-25.sbs
 guvenli-alisveris-hizmet.com
 guvenli-alisvers.com
 guvenli-siparis-onay-10.sbs
-guvenli-siparis-onay-15.sbs
 guvenli-siparis-onay-20.sbs
 guvenli-siparis-onay-25.sbs
 guvenli-siparis-onay-30.sbs
@@ -2327,7 +2325,6 @@ haleockn.gleeze.com
 halkcicek.com
 halkfonu-ai.com
 halkkoopmarket.com
-halkonay.cfd
 halkonlline.cfd
 hangikredin.com
 hanhirdavat.com.tr
@@ -2732,7 +2729,6 @@ kajkasfnasn.com
 kaleotomotiv.netlify.app
 kalimeraaliihsan.duckdns.org
 kalnapolis.com
-kalwndkwn.gotdns.ch
 kamexon.com
 kampanyacil1n3.com
 kampanyaliurunler.duckdns.org
@@ -3195,7 +3191,6 @@ luxoyun.sbs
 lynstormora.world
 lzios.shop
 m-a-r-k-e-t.forum
-m-a101ceptefirsatburada.lol
 m.hhrh.shop
 m1234.icu
 m1xed.onl
@@ -5251,6 +5246,7 @@ vakifbanglar.xyz
 vakifemeklilikhayat.net
 vakifkatilim.kurumsalduyuru.com
 vakiifbnk.com
+vakiiifbn.com
 valuenticeau.com
 valuet-bcpt-vptan2.myonlineportal.ch
 valverino.website
